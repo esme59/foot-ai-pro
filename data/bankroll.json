@@ -1,10 +1,10 @@
 {
   "version": 10,
   "bankroll_initiale": 100.0,
-  "bankroll_actuelle": 92.74,
-  "benefice_total": -7.26,
-  "mises_totales": 100.0,
-  "gains_totaux": 92.74,
+  "bankroll_actuelle": 92.18,
+  "benefice_total": -7.82,
+  "mises_totales": 103.0,
+  "gains_totaux": 95.18,
   "mises_en_cours": 0.0,
   "paris": [
     {
@@ -2160,9 +2160,11 @@
       "exact_score_prediction": "0-2",
       "stake": 1.0,
       "potential_return": 1.18,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.18,
+      "status": "WON",
+      "result": "2-5",
+      "returned_amount": 1.18,
+      "settled_at": "2026-11-28T19:27:57.046724+00:00"
     },
     {
       "bet_id": "565868:Under 3.5",
@@ -2179,9 +2181,11 @@
       "exact_score_prediction": "1-0",
       "stake": 1.0,
       "potential_return": 1.19,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "8-1",
+      "returned_amount": 0.0,
+      "settled_at": "2026-11-28T19:28:02.502667+00:00"
     },
     {
       "bet_id": "559614:1X",
@@ -2217,9 +2221,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.26,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.26,
+      "status": "WON",
+      "result": "0-4",
+      "returned_amount": 1.26,
+      "settled_at": "2026-11-28T19:27:59.119153+00:00"
     }
   ],
   "last_updated": "2026-10-26T17:56:44.745862+01:00",
@@ -4377,9 +4383,11 @@
       "exact_score_prediction": "0-2",
       "stake": 1.0,
       "potential_return": 1.18,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.18,
+      "status": "WON",
+      "result": "2-5",
+      "returned_amount": 1.18,
+      "settled_at": "2026-11-28T19:27:57.046724+00:00"
     },
     {
       "bet_id": "565868:Under 3.5",
@@ -4396,9 +4404,11 @@
       "exact_score_prediction": "1-0",
       "stake": 1.0,
       "potential_return": 1.19,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "8-1",
+      "returned_amount": 0.0,
+      "settled_at": "2026-11-28T19:28:02.502667+00:00"
     },
     {
       "bet_id": "559614:1X",
@@ -4434,9 +4444,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.26,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.26,
+      "status": "WON",
+      "result": "0-4",
+      "returned_amount": 1.26,
+      "settled_at": "2026-11-28T19:27:59.119153+00:00"
     }
   ],
   "history": [
@@ -5439,6 +5451,36 @@
       "stake": 1.0,
       "profit": 0.25,
       "settled_at": "2026-11-28T00:58:36.919825+00:00"
+    },
+    {
+      "bet_id": "559612:X2",
+      "match": "Angers SCO - Racing Club de Lens",
+      "market": "X2",
+      "result": "2-5",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.18,
+      "settled_at": "2026-11-28T19:27:57.046724+00:00"
+    },
+    {
+      "bet_id": "560655:X2",
+      "match": "Manchester United FC - Brentford FC",
+      "market": "X2",
+      "result": "0-4",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.26,
+      "settled_at": "2026-11-28T19:27:59.119153+00:00"
+    },
+    {
+      "bet_id": "565868:Under 3.5",
+      "match": "SC Paderborn 07 - FC Schalke 04",
+      "market": "Under 3.5",
+      "result": "8-1",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-11-28T19:28:02.502667+00:00"
     }
   ],
   "backtests": [
@@ -9339,10 +9381,10 @@
     }
   ],
   "created_at": "2026-10-26T18:11:41.354906+00:00",
-  "bankroll": 92.74,
+  "bankroll": 92.18,
   "initial_bankroll": 100.0,
   "starting_bankroll": 100.0,
-  "profit": -7.26,
+  "profit": -7.82,
   "historique": [
     {
       "bet_id": "559648:Over 1.5",
@@ -10343,15 +10385,45 @@
       "stake": 1.0,
       "profit": 0.25,
       "settled_at": "2026-11-28T00:58:36.919825+00:00"
+    },
+    {
+      "bet_id": "559612:X2",
+      "match": "Angers SCO - Racing Club de Lens",
+      "market": "X2",
+      "result": "2-5",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.18,
+      "settled_at": "2026-11-28T19:27:57.046724+00:00"
+    },
+    {
+      "bet_id": "560655:X2",
+      "match": "Manchester United FC - Brentford FC",
+      "market": "X2",
+      "result": "0-4",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.26,
+      "settled_at": "2026-11-28T19:27:59.119153+00:00"
+    },
+    {
+      "bet_id": "565868:Under 3.5",
+      "match": "SC Paderborn 07 - FC Schalke 04",
+      "market": "Under 3.5",
+      "result": "8-1",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-11-28T19:28:02.502667+00:00"
     }
   ],
   "statistiques": {
     "total_paris": 106,
-    "paris_gagnes": 75,
-    "paris_perdus": 25,
-    "paris_en_attente": 6,
-    "taux_reussite": 75.0
+    "paris_gagnes": 77,
+    "paris_perdus": 26,
+    "paris_en_attente": 3,
+    "taux_reussite": 74.76
   },
-  "derniere_mise_a_jour": "2026-11-28T11:16:14.548464+00:00",
-  "updated_at": "2026-11-28T11:16:14.548470+00:00"
+  "derniere_mise_a_jour": "2026-11-28T19:28:05.916036+00:00",
+  "updated_at": "2026-11-28T19:28:05.916045+00:00"
 }
