@@ -1,10 +1,10 @@
 {
   "version": 10,
   "bankroll_initiale": 100.0,
-  "bankroll_actuelle": 90.37,
-  "benefice_total": -9.63,
-  "mises_totales": 106.0,
-  "gains_totaux": 96.37,
+  "bankroll_actuelle": 91.62,
+  "benefice_total": -8.38,
+  "mises_totales": 112.0,
+  "gains_totaux": 103.62,
   "mises_en_cours": 0.0,
   "paris": [
     {
@@ -2248,9 +2248,11 @@
       "exact_score_prediction": "0-1",
       "stake": 1.0,
       "potential_return": 1.15,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.15,
+      "status": "WON",
+      "result": "0-2",
+      "returned_amount": 1.15,
+      "settled_at": "2026-11-29T19:51:37.771143+00:00"
     },
     {
       "bet_id": "564758:Under 3.5",
@@ -2267,9 +2269,11 @@
       "exact_score_prediction": "0-1",
       "stake": 1.0,
       "potential_return": 1.17,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.17,
+      "status": "WON",
+      "result": "1-2",
+      "returned_amount": 1.17,
+      "settled_at": "2026-11-29T19:51:39.395100+00:00"
     },
     {
       "bet_id": "558509:X2",
@@ -2286,9 +2290,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.22,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.22,
+      "status": "WON",
+      "result": "0-0",
+      "returned_amount": 1.22,
+      "settled_at": "2026-11-29T19:51:42.569087+00:00"
     },
     {
       "bet_id": "558512:1X",
@@ -2305,9 +2311,11 @@
       "exact_score_prediction": "2-1",
       "stake": 1.0,
       "potential_return": 1.22,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.22,
+      "status": "WON",
+      "result": "4-0",
+      "returned_amount": 1.22,
+      "settled_at": "2026-11-29T19:51:42.569167+00:00"
     },
     {
       "bet_id": "564766:X2",
@@ -2324,9 +2332,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.23,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.23,
+      "status": "WON",
+      "result": "1-5",
+      "returned_amount": 1.23,
+      "settled_at": "2026-11-29T19:51:39.395181+00:00"
     },
     {
       "bet_id": "565873:Over 2.5",
@@ -2343,9 +2353,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.26,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.26,
+      "status": "WON",
+      "result": "2-2",
+      "returned_amount": 1.26,
+      "settled_at": "2026-11-29T19:51:41.045752+00:00"
     }
   ],
   "last_updated": "2026-10-26T17:56:44.745862+01:00",
@@ -4591,9 +4603,11 @@
       "exact_score_prediction": "0-1",
       "stake": 1.0,
       "potential_return": 1.15,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.15,
+      "status": "WON",
+      "result": "0-2",
+      "returned_amount": 1.15,
+      "settled_at": "2026-11-29T19:51:37.771143+00:00"
     },
     {
       "bet_id": "564758:Under 3.5",
@@ -4610,9 +4624,11 @@
       "exact_score_prediction": "0-1",
       "stake": 1.0,
       "potential_return": 1.17,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.17,
+      "status": "WON",
+      "result": "1-2",
+      "returned_amount": 1.17,
+      "settled_at": "2026-11-29T19:51:39.395100+00:00"
     },
     {
       "bet_id": "558509:X2",
@@ -4629,9 +4645,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.22,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.22,
+      "status": "WON",
+      "result": "0-0",
+      "returned_amount": 1.22,
+      "settled_at": "2026-11-29T19:51:42.569087+00:00"
     },
     {
       "bet_id": "558512:1X",
@@ -4648,9 +4666,11 @@
       "exact_score_prediction": "2-1",
       "stake": 1.0,
       "potential_return": 1.22,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.22,
+      "status": "WON",
+      "result": "4-0",
+      "returned_amount": 1.22,
+      "settled_at": "2026-11-29T19:51:42.569167+00:00"
     },
     {
       "bet_id": "564766:X2",
@@ -4667,9 +4687,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.23,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.23,
+      "status": "WON",
+      "result": "1-5",
+      "returned_amount": 1.23,
+      "settled_at": "2026-11-29T19:51:39.395181+00:00"
     },
     {
       "bet_id": "565873:Over 2.5",
@@ -4686,9 +4708,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.26,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.26,
+      "status": "WON",
+      "result": "2-2",
+      "returned_amount": 1.26,
+      "settled_at": "2026-11-29T19:51:41.045752+00:00"
     }
   ],
   "history": [
@@ -5751,6 +5775,66 @@
       "stake": 1.0,
       "profit": -1.0,
       "settled_at": "2026-11-29T01:49:25.817164+00:00"
+    },
+    {
+      "bet_id": "560660:Under 3.5",
+      "match": "Sunderland AFC - Tottenham Hotspur FC",
+      "market": "Under 3.5",
+      "result": "0-2",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.15,
+      "settled_at": "2026-11-29T19:51:37.771143+00:00"
+    },
+    {
+      "bet_id": "564758:Under 3.5",
+      "match": "RC Celta de Vigo - Villarreal CF",
+      "market": "Under 3.5",
+      "result": "1-2",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.17,
+      "settled_at": "2026-11-29T19:51:39.395100+00:00"
+    },
+    {
+      "bet_id": "564766:X2",
+      "match": "RC Deportivo La Coruña - FC Barcelona",
+      "market": "X2",
+      "result": "1-5",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.23,
+      "settled_at": "2026-11-29T19:51:39.395181+00:00"
+    },
+    {
+      "bet_id": "565873:Over 2.5",
+      "match": "SC Freiburg - RB Leipzig",
+      "market": "Over 2.5",
+      "result": "2-2",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.26,
+      "settled_at": "2026-11-29T19:51:41.045752+00:00"
+    },
+    {
+      "bet_id": "558509:X2",
+      "match": "US Sassuolo Calcio - SSC Napoli",
+      "market": "X2",
+      "result": "0-0",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.22,
+      "settled_at": "2026-11-29T19:51:42.569087+00:00"
+    },
+    {
+      "bet_id": "558512:1X",
+      "match": "AS Roma - AC Monza",
+      "market": "1X",
+      "result": "4-0",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.22,
+      "settled_at": "2026-11-29T19:51:42.569167+00:00"
     }
   ],
   "backtests": [
@@ -9876,13 +9960,127 @@
       "profit_simulated": 0.35,
       "created_at": "2026-11-29T11:24:34.124973+00:00",
       "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:559613:Over 2.5",
+      "match_id": 559613,
+      "date": "2026-11-28",
+      "competition": "FL1",
+      "competition_name": "Ligue 1",
+      "home_team": "Le Havre AC",
+      "away_team": "RC Strasbourg Alsace",
+      "market": "Over 2.5",
+      "probability": 0.7203,
+      "estimated_odds": 1.39,
+      "predicted_score": "1-2",
+      "actual_score": "1-3",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.39,
+      "created_at": "2026-11-29T19:51:44.176618+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:564767:Under 3.5",
+      "match_id": 564767,
+      "date": "2026-11-28",
+      "competition": "PD",
+      "competition_name": "Liga",
+      "home_team": "Málaga CF",
+      "away_team": "Athletic Club",
+      "market": "Under 3.5",
+      "probability": 0.7161,
+      "estimated_odds": 1.4,
+      "predicted_score": "1-1",
+      "actual_score": "3-4",
+      "stake_simulated": 1.0,
+      "status": "LOST",
+      "profit_simulated": -1.0,
+      "created_at": "2026-11-29T19:51:44.177810+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:565870:Under 3.5",
+      "match_id": 565870,
+      "date": "2026-11-28",
+      "competition": "BL1",
+      "competition_name": "Bundesliga",
+      "home_team": "VfB Stuttgart",
+      "away_team": "Eintracht Frankfurt",
+      "market": "Under 3.5",
+      "probability": 0.7081,
+      "estimated_odds": 1.41,
+      "predicted_score": "1-1",
+      "actual_score": "2-2",
+      "stake_simulated": 1.0,
+      "status": "LOST",
+      "profit_simulated": -1.0,
+      "created_at": "2026-11-29T19:51:44.178940+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:565866:Under 3.5",
+      "match_id": 565866,
+      "date": "2026-11-28",
+      "competition": "BL1",
+      "competition_name": "Bundesliga",
+      "home_team": "1. FC Köln",
+      "away_team": "SV 07 Elversberg",
+      "market": "Under 3.5",
+      "probability": 0.7055,
+      "estimated_odds": 1.42,
+      "predicted_score": "1-1",
+      "actual_score": "5-0",
+      "stake_simulated": 1.0,
+      "status": "LOST",
+      "profit_simulated": -1.0,
+      "created_at": "2026-11-29T19:51:44.178381+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:558518:1X",
+      "match_id": 558518,
+      "date": "2026-11-28",
+      "competition": "SA",
+      "competition_name": "Serie A",
+      "home_team": "FC Internazionale Milano",
+      "away_team": "Genoa CFC",
+      "market": "1X",
+      "probability": 0.6977,
+      "estimated_odds": 1.43,
+      "predicted_score": "1-1",
+      "actual_score": "4-0",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.43,
+      "created_at": "2026-11-29T19:51:44.179550+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:560653:X2",
+      "match_id": 560653,
+      "date": "2026-11-28",
+      "competition": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Ipswich Town FC",
+      "away_team": "Aston Villa FC",
+      "market": "X2",
+      "probability": 0.6814,
+      "estimated_odds": 1.47,
+      "predicted_score": "1-1",
+      "actual_score": "2-2",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.47,
+      "created_at": "2026-11-29T19:51:44.177364+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
     }
   ],
   "created_at": "2026-10-26T18:11:41.354906+00:00",
-  "bankroll": 90.37,
+  "bankroll": 91.62,
   "initial_bankroll": 100.0,
   "starting_bankroll": 100.0,
-  "profit": -9.63,
+  "profit": -8.38,
   "historique": [
     {
       "bet_id": "559648:Over 1.5",
@@ -10943,15 +11141,75 @@
       "stake": 1.0,
       "profit": -1.0,
       "settled_at": "2026-11-29T01:49:25.817164+00:00"
+    },
+    {
+      "bet_id": "560660:Under 3.5",
+      "match": "Sunderland AFC - Tottenham Hotspur FC",
+      "market": "Under 3.5",
+      "result": "0-2",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.15,
+      "settled_at": "2026-11-29T19:51:37.771143+00:00"
+    },
+    {
+      "bet_id": "564758:Under 3.5",
+      "match": "RC Celta de Vigo - Villarreal CF",
+      "market": "Under 3.5",
+      "result": "1-2",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.17,
+      "settled_at": "2026-11-29T19:51:39.395100+00:00"
+    },
+    {
+      "bet_id": "564766:X2",
+      "match": "RC Deportivo La Coruña - FC Barcelona",
+      "market": "X2",
+      "result": "1-5",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.23,
+      "settled_at": "2026-11-29T19:51:39.395181+00:00"
+    },
+    {
+      "bet_id": "565873:Over 2.5",
+      "match": "SC Freiburg - RB Leipzig",
+      "market": "Over 2.5",
+      "result": "2-2",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.26,
+      "settled_at": "2026-11-29T19:51:41.045752+00:00"
+    },
+    {
+      "bet_id": "558509:X2",
+      "match": "US Sassuolo Calcio - SSC Napoli",
+      "market": "X2",
+      "result": "0-0",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.22,
+      "settled_at": "2026-11-29T19:51:42.569087+00:00"
+    },
+    {
+      "bet_id": "558512:1X",
+      "match": "AS Roma - AC Monza",
+      "market": "1X",
+      "result": "4-0",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.22,
+      "settled_at": "2026-11-29T19:51:42.569167+00:00"
     }
   ],
   "statistiques": {
     "total_paris": 112,
-    "paris_gagnes": 78,
+    "paris_gagnes": 84,
     "paris_perdus": 28,
-    "paris_en_attente": 6,
-    "taux_reussite": 73.58
+    "paris_en_attente": 0,
+    "taux_reussite": 75.0
   },
-  "derniere_mise_a_jour": "2026-11-29T11:24:34.143136+00:00",
-  "updated_at": "2026-11-29T11:24:34.143142+00:00"
+  "derniere_mise_a_jour": "2026-11-29T19:51:44.188014+00:00",
+  "updated_at": "2026-11-29T19:51:44.188018+00:00"
 }
