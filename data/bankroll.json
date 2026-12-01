@@ -1,10 +1,10 @@
 {
   "version": 10,
   "bankroll_initiale": 100.0,
-  "bankroll_actuelle": 91.62,
-  "benefice_total": -8.38,
-  "mises_totales": 112.0,
-  "gains_totaux": 103.62,
+  "bankroll_actuelle": 92.35,
+  "benefice_total": -7.65,
+  "mises_totales": 115.0,
+  "gains_totaux": 107.35,
   "mises_en_cours": 0.0,
   "paris": [
     {
@@ -2374,9 +2374,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.2,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.2,
+      "status": "WON",
+      "result": "0-1",
+      "returned_amount": 1.2,
+      "settled_at": "2026-12-01T05:25:01.764725+00:00"
     },
     {
       "bet_id": "564763:Under 3.5",
@@ -2393,9 +2395,11 @@
       "exact_score_prediction": "1-0",
       "stake": 1.0,
       "potential_return": 1.22,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.22,
+      "status": "WON",
+      "result": "0-0",
+      "returned_amount": 1.22,
+      "settled_at": "2026-12-01T05:24:58.637733+00:00"
     },
     {
       "bet_id": "558516:Over 2.5",
@@ -2412,6 +2416,27 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.31,
+      "profit": 0.31,
+      "status": "WON",
+      "result": "1-2",
+      "returned_amount": 1.31,
+      "settled_at": "2026-12-01T05:25:01.764805+00:00"
+    },
+    {
+      "bet_id": "560668:Over 2.5",
+      "match_id": 560668,
+      "competition": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Coventry City FC",
+      "away_team": "Ipswich Town FC",
+      "match_date": "2026-12-01T20:00:00+00:00",
+      "created_date": "2026-12-01",
+      "market": "Over 2.5",
+      "probability": 0.6954,
+      "odds": 1.44,
+      "exact_score_prediction": "1-1",
+      "stake": 1.0,
+      "potential_return": 1.44,
       "profit": 0.0,
       "status": "PENDING",
       "result": null
@@ -4786,9 +4811,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.2,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.2,
+      "status": "WON",
+      "result": "0-1",
+      "returned_amount": 1.2,
+      "settled_at": "2026-12-01T05:25:01.764725+00:00"
     },
     {
       "bet_id": "564763:Under 3.5",
@@ -4805,9 +4832,11 @@
       "exact_score_prediction": "1-0",
       "stake": 1.0,
       "potential_return": 1.22,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.22,
+      "status": "WON",
+      "result": "0-0",
+      "returned_amount": 1.22,
+      "settled_at": "2026-12-01T05:24:58.637733+00:00"
     },
     {
       "bet_id": "558516:Over 2.5",
@@ -4824,6 +4853,27 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.31,
+      "profit": 0.31,
+      "status": "WON",
+      "result": "1-2",
+      "returned_amount": 1.31,
+      "settled_at": "2026-12-01T05:25:01.764805+00:00"
+    },
+    {
+      "bet_id": "560668:Over 2.5",
+      "match_id": 560668,
+      "competition": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Coventry City FC",
+      "away_team": "Ipswich Town FC",
+      "match_date": "2026-12-01T20:00:00+00:00",
+      "created_date": "2026-12-01",
+      "market": "Over 2.5",
+      "probability": 0.6954,
+      "odds": 1.44,
+      "exact_score_prediction": "1-1",
+      "stake": 1.0,
+      "potential_return": 1.44,
       "profit": 0.0,
       "status": "PENDING",
       "result": null
@@ -5949,6 +5999,36 @@
       "stake": 1.0,
       "profit": 0.22,
       "settled_at": "2026-11-29T19:51:42.569167+00:00"
+    },
+    {
+      "bet_id": "564763:Under 3.5",
+      "match": "RCD Espanyol de Barcelona - Getafe CF",
+      "market": "Under 3.5",
+      "result": "0-0",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.22,
+      "settled_at": "2026-12-01T05:24:58.637733+00:00"
+    },
+    {
+      "bet_id": "558510:X2",
+      "match": "Cagliari Calcio - AC Milan",
+      "market": "X2",
+      "result": "0-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.2,
+      "settled_at": "2026-12-01T05:25:01.764725+00:00"
+    },
+    {
+      "bet_id": "558516:Over 2.5",
+      "match": "US Lecce - Atalanta BC",
+      "market": "Over 2.5",
+      "result": "1-2",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.31,
+      "settled_at": "2026-12-01T05:25:01.764805+00:00"
     }
   ],
   "backtests": [
@@ -10416,13 +10496,70 @@
       "profit_simulated": 0.3,
       "created_at": "2026-11-30T12:51:09.433496+00:00",
       "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:558510:X2",
+      "match_id": 558510,
+      "date": "2026-11-30",
+      "competition": "SA",
+      "competition_name": "Serie A",
+      "home_team": "Cagliari Calcio",
+      "away_team": "AC Milan",
+      "market": "X2",
+      "probability": 0.8319,
+      "estimated_odds": 1.2,
+      "predicted_score": "1-2",
+      "actual_score": "0-1",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.2,
+      "created_at": "2026-12-01T05:25:03.899037+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:564763:Under 3.5",
+      "match_id": 564763,
+      "date": "2026-11-30",
+      "competition": "PD",
+      "competition_name": "Liga",
+      "home_team": "RCD Espanyol de Barcelona",
+      "away_team": "Getafe CF",
+      "market": "Under 3.5",
+      "probability": 0.8205,
+      "estimated_odds": 1.22,
+      "predicted_score": "1-0",
+      "actual_score": "0-0",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.22,
+      "created_at": "2026-12-01T05:25:03.898287+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:558516:Over 2.5",
+      "match_id": 558516,
+      "date": "2026-11-30",
+      "competition": "SA",
+      "competition_name": "Serie A",
+      "home_team": "US Lecce",
+      "away_team": "Atalanta BC",
+      "market": "Over 2.5",
+      "probability": 0.7616,
+      "estimated_odds": 1.31,
+      "predicted_score": "1-2",
+      "actual_score": "1-2",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.31,
+      "created_at": "2026-12-01T05:25:03.898803+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
     }
   ],
   "created_at": "2026-10-26T18:11:41.354906+00:00",
-  "bankroll": 91.62,
+  "bankroll": 92.35,
   "initial_bankroll": 100.0,
   "starting_bankroll": 100.0,
-  "profit": -8.38,
+  "profit": -7.65,
   "historique": [
     {
       "bet_id": "559648:Over 1.5",
@@ -11543,15 +11680,45 @@
       "stake": 1.0,
       "profit": 0.22,
       "settled_at": "2026-11-29T19:51:42.569167+00:00"
+    },
+    {
+      "bet_id": "564763:Under 3.5",
+      "match": "RCD Espanyol de Barcelona - Getafe CF",
+      "market": "Under 3.5",
+      "result": "0-0",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.22,
+      "settled_at": "2026-12-01T05:24:58.637733+00:00"
+    },
+    {
+      "bet_id": "558510:X2",
+      "match": "Cagliari Calcio - AC Milan",
+      "market": "X2",
+      "result": "0-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.2,
+      "settled_at": "2026-12-01T05:25:01.764725+00:00"
+    },
+    {
+      "bet_id": "558516:Over 2.5",
+      "match": "US Lecce - Atalanta BC",
+      "market": "Over 2.5",
+      "result": "1-2",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.31,
+      "settled_at": "2026-12-01T05:25:01.764805+00:00"
     }
   ],
   "statistiques": {
-    "total_paris": 115,
-    "paris_gagnes": 84,
+    "total_paris": 116,
+    "paris_gagnes": 87,
     "paris_perdus": 28,
-    "paris_en_attente": 3,
-    "taux_reussite": 75.0
+    "paris_en_attente": 1,
+    "taux_reussite": 75.65
   },
-  "derniere_mise_a_jour": "2026-11-30T12:51:09.442587+00:00",
-  "updated_at": "2026-11-30T12:51:09.442592+00:00"
+  "derniere_mise_a_jour": "2026-12-01T05:25:03.920194+00:00",
+  "updated_at": "2026-12-01T05:25:03.920201+00:00"
 }
