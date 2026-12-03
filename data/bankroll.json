@@ -1,10 +1,10 @@
 {
   "version": 10,
   "bankroll_initiale": 100.0,
-  "bankroll_actuelle": 91.35,
-  "benefice_total": -8.65,
-  "mises_totales": 116.0,
-  "gains_totaux": 107.35,
+  "bankroll_actuelle": 92.96,
+  "benefice_total": -7.04,
+  "mises_totales": 122.0,
+  "gains_totaux": 114.96,
   "mises_en_cours": 0.0,
   "paris": [
     {
@@ -2458,9 +2458,11 @@
       "exact_score_prediction": "1-0",
       "stake": 1.0,
       "potential_return": 1.14,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.14,
+      "status": "WON",
+      "result": "2-1",
+      "returned_amount": 1.14,
+      "settled_at": "2026-12-03T01:29:18.623014+00:00"
     },
     {
       "bet_id": "560670:1X",
@@ -2477,9 +2479,11 @@
       "exact_score_prediction": "2-0",
       "stake": 1.0,
       "potential_return": 1.21,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.21,
+      "status": "WON",
+      "result": "2-1",
+      "returned_amount": 1.21,
+      "settled_at": "2026-12-03T01:29:18.623109+00:00"
     },
     {
       "bet_id": "564857:Over 2.5",
@@ -2496,9 +2500,11 @@
       "exact_score_prediction": "2-1",
       "stake": 1.0,
       "potential_return": 1.27,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.27,
+      "status": "WON",
+      "result": "2-1",
+      "returned_amount": 1.27,
+      "settled_at": "2026-12-03T01:29:20.138585+00:00"
     },
     {
       "bet_id": "560665:1X",
@@ -2515,9 +2521,11 @@
       "exact_score_prediction": "2-1",
       "stake": 1.0,
       "potential_return": 1.31,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.31,
+      "status": "WON",
+      "result": "2-1",
+      "returned_amount": 1.31,
+      "settled_at": "2026-12-03T01:29:18.623154+00:00"
     },
     {
       "bet_id": "560666:1X",
@@ -2534,9 +2542,11 @@
       "exact_score_prediction": "1-1",
       "stake": 1.0,
       "potential_return": 1.33,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.33,
+      "status": "WON",
+      "result": "2-1",
+      "returned_amount": 1.33,
+      "settled_at": "2026-12-03T01:29:18.623172+00:00"
     },
     {
       "bet_id": "564855:Over 2.5",
@@ -2553,6 +2563,27 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.35,
+      "profit": 0.35,
+      "status": "WON",
+      "result": "0-4",
+      "returned_amount": 1.35,
+      "settled_at": "2026-12-03T01:29:20.138668+00:00"
+    },
+    {
+      "bet_id": "560662:Under 3.5",
+      "match_id": 560662,
+      "competition": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Tottenham Hotspur FC",
+      "away_team": "Fulham FC",
+      "match_date": "2026-12-03T20:00:00+00:00",
+      "created_date": "2026-12-03",
+      "market": "Under 3.5",
+      "probability": 0.803,
+      "odds": 1.25,
+      "exact_score_prediction": "1-0",
+      "stake": 1.0,
+      "potential_return": 1.25,
       "profit": 0.0,
       "status": "PENDING",
       "result": null
@@ -5011,9 +5042,11 @@
       "exact_score_prediction": "1-0",
       "stake": 1.0,
       "potential_return": 1.14,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.14,
+      "status": "WON",
+      "result": "2-1",
+      "returned_amount": 1.14,
+      "settled_at": "2026-12-03T01:29:18.623014+00:00"
     },
     {
       "bet_id": "560670:1X",
@@ -5030,9 +5063,11 @@
       "exact_score_prediction": "2-0",
       "stake": 1.0,
       "potential_return": 1.21,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.21,
+      "status": "WON",
+      "result": "2-1",
+      "returned_amount": 1.21,
+      "settled_at": "2026-12-03T01:29:18.623109+00:00"
     },
     {
       "bet_id": "564857:Over 2.5",
@@ -5049,9 +5084,11 @@
       "exact_score_prediction": "2-1",
       "stake": 1.0,
       "potential_return": 1.27,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.27,
+      "status": "WON",
+      "result": "2-1",
+      "returned_amount": 1.27,
+      "settled_at": "2026-12-03T01:29:20.138585+00:00"
     },
     {
       "bet_id": "560665:1X",
@@ -5068,9 +5105,11 @@
       "exact_score_prediction": "2-1",
       "stake": 1.0,
       "potential_return": 1.31,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.31,
+      "status": "WON",
+      "result": "2-1",
+      "returned_amount": 1.31,
+      "settled_at": "2026-12-03T01:29:18.623154+00:00"
     },
     {
       "bet_id": "560666:1X",
@@ -5087,9 +5126,11 @@
       "exact_score_prediction": "1-1",
       "stake": 1.0,
       "potential_return": 1.33,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.33,
+      "status": "WON",
+      "result": "2-1",
+      "returned_amount": 1.33,
+      "settled_at": "2026-12-03T01:29:18.623172+00:00"
     },
     {
       "bet_id": "564855:Over 2.5",
@@ -5106,6 +5147,27 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.35,
+      "profit": 0.35,
+      "status": "WON",
+      "result": "0-4",
+      "returned_amount": 1.35,
+      "settled_at": "2026-12-03T01:29:20.138668+00:00"
+    },
+    {
+      "bet_id": "560662:Under 3.5",
+      "match_id": 560662,
+      "competition": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Tottenham Hotspur FC",
+      "away_team": "Fulham FC",
+      "match_date": "2026-12-03T20:00:00+00:00",
+      "created_date": "2026-12-03",
+      "market": "Under 3.5",
+      "probability": 0.803,
+      "odds": 1.25,
+      "exact_score_prediction": "1-0",
+      "stake": 1.0,
+      "potential_return": 1.25,
       "profit": 0.0,
       "status": "PENDING",
       "result": null
@@ -6271,6 +6333,66 @@
       "stake": 1.0,
       "profit": -1.0,
       "settled_at": "2026-12-02T00:58:25.005259+00:00"
+    },
+    {
+      "bet_id": "560663:1X",
+      "match": "Liverpool FC - Sunderland AFC",
+      "market": "1X",
+      "result": "2-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.14,
+      "settled_at": "2026-12-03T01:29:18.623014+00:00"
+    },
+    {
+      "bet_id": "560670:1X",
+      "match": "Newcastle United FC - Manchester United FC",
+      "market": "1X",
+      "result": "2-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.21,
+      "settled_at": "2026-12-03T01:29:18.623109+00:00"
+    },
+    {
+      "bet_id": "560665:1X",
+      "match": "Chelsea FC - Crystal Palace FC",
+      "market": "1X",
+      "result": "2-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.31,
+      "settled_at": "2026-12-03T01:29:18.623154+00:00"
+    },
+    {
+      "bet_id": "560666:1X",
+      "match": "Aston Villa FC - Everton FC",
+      "market": "1X",
+      "result": "2-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.33,
+      "settled_at": "2026-12-03T01:29:18.623172+00:00"
+    },
+    {
+      "bet_id": "564857:Over 2.5",
+      "match": "FC Barcelona - Club Atlético de Madrid",
+      "market": "Over 2.5",
+      "result": "2-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.27,
+      "settled_at": "2026-12-03T01:29:20.138585+00:00"
+    },
+    {
+      "bet_id": "564855:Over 2.5",
+      "match": "Real Sociedad de Fútbol - Real Madrid CF",
+      "market": "Over 2.5",
+      "result": "0-4",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.35,
+      "settled_at": "2026-12-03T01:29:20.138668+00:00"
     }
   ],
   "backtests": [
@@ -10814,13 +10936,127 @@
       "profit_simulated": -1.0,
       "created_at": "2026-12-02T00:58:31.465536+00:00",
       "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:560663:1X",
+      "match_id": 560663,
+      "date": "2026-12-02",
+      "competition": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Liverpool FC",
+      "away_team": "Sunderland AFC",
+      "market": "1X",
+      "probability": 0.8791,
+      "estimated_odds": 1.14,
+      "predicted_score": "1-0",
+      "actual_score": "2-1",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.14,
+      "created_at": "2026-12-03T01:29:24.417028+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:560670:1X",
+      "match_id": 560670,
+      "date": "2026-12-02",
+      "competition": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Newcastle United FC",
+      "away_team": "Manchester United FC",
+      "market": "1X",
+      "probability": 0.8235,
+      "estimated_odds": 1.21,
+      "predicted_score": "2-0",
+      "actual_score": "2-1",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.21,
+      "created_at": "2026-12-03T01:29:24.417857+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:564857:Over 2.5",
+      "match_id": 564857,
+      "date": "2026-12-02",
+      "competition": "PD",
+      "competition_name": "Liga",
+      "home_team": "FC Barcelona",
+      "away_team": "Club Atlético de Madrid",
+      "market": "Over 2.5",
+      "probability": 0.7844,
+      "estimated_odds": 1.27,
+      "predicted_score": "2-1",
+      "actual_score": "2-1",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.27,
+      "created_at": "2026-12-03T01:29:24.418356+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:560665:1X",
+      "match_id": 560665,
+      "date": "2026-12-02",
+      "competition": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Chelsea FC",
+      "away_team": "Crystal Palace FC",
+      "market": "1X",
+      "probability": 0.7607,
+      "estimated_odds": 1.31,
+      "predicted_score": "2-1",
+      "actual_score": "2-1",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.31,
+      "created_at": "2026-12-03T01:29:24.417328+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:560666:1X",
+      "match_id": 560666,
+      "date": "2026-12-02",
+      "competition": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Aston Villa FC",
+      "away_team": "Everton FC",
+      "market": "1X",
+      "probability": 0.7532,
+      "estimated_odds": 1.33,
+      "predicted_score": "1-1",
+      "actual_score": "2-1",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.33,
+      "created_at": "2026-12-03T01:29:24.417591+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:564855:Over 2.5",
+      "match_id": 564855,
+      "date": "2026-12-02",
+      "competition": "PD",
+      "competition_name": "Liga",
+      "home_team": "Real Sociedad de Fútbol",
+      "away_team": "Real Madrid CF",
+      "market": "Over 2.5",
+      "probability": 0.7431,
+      "estimated_odds": 1.35,
+      "predicted_score": "1-2",
+      "actual_score": "0-4",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.35,
+      "created_at": "2026-12-03T01:29:24.418221+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
     }
   ],
   "created_at": "2026-10-26T18:11:41.354906+00:00",
-  "bankroll": 91.35,
+  "bankroll": 92.96,
   "initial_bankroll": 100.0,
   "starting_bankroll": 100.0,
-  "profit": -8.65,
+  "profit": -7.04,
   "historique": [
     {
       "bet_id": "559648:Over 1.5",
@@ -11981,15 +12217,75 @@
       "stake": 1.0,
       "profit": -1.0,
       "settled_at": "2026-12-02T00:58:25.005259+00:00"
+    },
+    {
+      "bet_id": "560663:1X",
+      "match": "Liverpool FC - Sunderland AFC",
+      "market": "1X",
+      "result": "2-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.14,
+      "settled_at": "2026-12-03T01:29:18.623014+00:00"
+    },
+    {
+      "bet_id": "560670:1X",
+      "match": "Newcastle United FC - Manchester United FC",
+      "market": "1X",
+      "result": "2-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.21,
+      "settled_at": "2026-12-03T01:29:18.623109+00:00"
+    },
+    {
+      "bet_id": "560665:1X",
+      "match": "Chelsea FC - Crystal Palace FC",
+      "market": "1X",
+      "result": "2-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.31,
+      "settled_at": "2026-12-03T01:29:18.623154+00:00"
+    },
+    {
+      "bet_id": "560666:1X",
+      "match": "Aston Villa FC - Everton FC",
+      "market": "1X",
+      "result": "2-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.33,
+      "settled_at": "2026-12-03T01:29:18.623172+00:00"
+    },
+    {
+      "bet_id": "564857:Over 2.5",
+      "match": "FC Barcelona - Club Atlético de Madrid",
+      "market": "Over 2.5",
+      "result": "2-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.27,
+      "settled_at": "2026-12-03T01:29:20.138585+00:00"
+    },
+    {
+      "bet_id": "564855:Over 2.5",
+      "match": "Real Sociedad de Fútbol - Real Madrid CF",
+      "market": "Over 2.5",
+      "result": "0-4",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.35,
+      "settled_at": "2026-12-03T01:29:20.138668+00:00"
     }
   ],
   "statistiques": {
-    "total_paris": 122,
-    "paris_gagnes": 87,
+    "total_paris": 123,
+    "paris_gagnes": 93,
     "paris_perdus": 29,
-    "paris_en_attente": 6,
-    "taux_reussite": 75.0
+    "paris_en_attente": 1,
+    "taux_reussite": 76.23
   },
-  "derniere_mise_a_jour": "2026-12-02T00:58:31.507356+00:00",
-  "updated_at": "2026-12-02T00:58:31.507359+00:00"
+  "derniere_mise_a_jour": "2026-12-03T01:29:24.433875+00:00",
+  "updated_at": "2026-12-03T01:29:24.433879+00:00"
 }
