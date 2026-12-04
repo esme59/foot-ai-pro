@@ -1,9 +1,9 @@
 {
   "version": 10,
   "bankroll_initiale": 100.0,
-  "bankroll_actuelle": 93.21,
-  "benefice_total": -6.79,
-  "mises_totales": 123.0,
+  "bankroll_actuelle": 90.21,
+  "benefice_total": -9.79,
+  "mises_totales": 126.0,
   "gains_totaux": 116.21,
   "mises_en_cours": 0.0,
   "paris": [
@@ -2605,9 +2605,11 @@
       "exact_score_prediction": "1-1",
       "stake": 1.0,
       "potential_return": 1.22,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "2-2",
+      "returned_amount": 0.0,
+      "settled_at": "2026-12-04T22:17:40.022920+00:00"
     },
     {
       "bet_id": "558502:X2",
@@ -2624,9 +2626,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.3,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "1-0",
+      "returned_amount": 0.0,
+      "settled_at": "2026-12-04T22:17:43.155975+00:00"
     },
     {
       "bet_id": "559609:X2",
@@ -2662,9 +2666,11 @@
       "exact_score_prediction": "2-1",
       "stake": 1.0,
       "potential_return": 1.41,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "1-0",
+      "returned_amount": 0.0,
+      "settled_at": "2026-12-04T22:17:41.468090+00:00"
     }
   ],
   "last_updated": "2026-10-26T17:56:44.745862+01:00",
@@ -5267,9 +5273,11 @@
       "exact_score_prediction": "1-1",
       "stake": 1.0,
       "potential_return": 1.22,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "2-2",
+      "returned_amount": 0.0,
+      "settled_at": "2026-12-04T22:17:40.022920+00:00"
     },
     {
       "bet_id": "558502:X2",
@@ -5286,9 +5294,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.3,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "1-0",
+      "returned_amount": 0.0,
+      "settled_at": "2026-12-04T22:17:43.155975+00:00"
     },
     {
       "bet_id": "559609:X2",
@@ -5324,9 +5334,11 @@
       "exact_score_prediction": "2-1",
       "stake": 1.0,
       "potential_return": 1.41,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "1-0",
+      "returned_amount": 0.0,
+      "settled_at": "2026-12-04T22:17:41.468090+00:00"
     }
   ],
   "history": [
@@ -6559,6 +6571,36 @@
       "stake": 1.0,
       "profit": 0.25,
       "settled_at": "2026-12-04T03:49:49.441535+00:00"
+    },
+    {
+      "bet_id": "564770:Under 3.5",
+      "match": "Deportivo Alavés - RCD Espanyol de Barcelona",
+      "market": "Under 3.5",
+      "result": "2-2",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-12-04T22:17:40.022920+00:00"
+    },
+    {
+      "bet_id": "565882:Over 2.5",
+      "match": "FC Bayern München - SC Paderborn 07",
+      "market": "Over 2.5",
+      "result": "1-0",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-12-04T22:17:41.468090+00:00"
+    },
+    {
+      "bet_id": "558502:X2",
+      "match": "Bologna FC 1909 - AS Roma",
+      "market": "X2",
+      "result": "1-0",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-12-04T22:17:43.155975+00:00"
     }
   ],
   "backtests": [
@@ -11238,10 +11280,10 @@
     }
   ],
   "created_at": "2026-10-26T18:11:41.354906+00:00",
-  "bankroll": 93.21,
+  "bankroll": 90.21,
   "initial_bankroll": 100.0,
   "starting_bankroll": 100.0,
-  "profit": -6.79,
+  "profit": -9.79,
   "historique": [
     {
       "bet_id": "559648:Over 1.5",
@@ -12472,15 +12514,45 @@
       "stake": 1.0,
       "profit": 0.25,
       "settled_at": "2026-12-04T03:49:49.441535+00:00"
+    },
+    {
+      "bet_id": "564770:Under 3.5",
+      "match": "Deportivo Alavés - RCD Espanyol de Barcelona",
+      "market": "Under 3.5",
+      "result": "2-2",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-12-04T22:17:40.022920+00:00"
+    },
+    {
+      "bet_id": "565882:Over 2.5",
+      "match": "FC Bayern München - SC Paderborn 07",
+      "market": "Over 2.5",
+      "result": "1-0",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-12-04T22:17:41.468090+00:00"
+    },
+    {
+      "bet_id": "558502:X2",
+      "match": "Bologna FC 1909 - AS Roma",
+      "market": "X2",
+      "result": "1-0",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-12-04T22:17:43.155975+00:00"
     }
   ],
   "statistiques": {
     "total_paris": 127,
     "paris_gagnes": 94,
-    "paris_perdus": 29,
-    "paris_en_attente": 4,
-    "taux_reussite": 76.42
+    "paris_perdus": 32,
+    "paris_en_attente": 1,
+    "taux_reussite": 74.6
   },
-  "derniere_mise_a_jour": "2026-12-04T14:13:56.958746+00:00",
-  "updated_at": "2026-12-04T14:13:56.958754+00:00"
+  "derniere_mise_a_jour": "2026-12-04T22:17:44.740038+00:00",
+  "updated_at": "2026-12-04T22:17:44.740042+00:00"
 }
