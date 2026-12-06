@@ -1,10 +1,10 @@
 {
   "version": 10,
   "bankroll_initiale": 100.0,
-  "bankroll_actuelle": 89.18,
-  "benefice_total": -10.82,
-  "mises_totales": 132.0,
-  "gains_totaux": 121.18,
+  "bankroll_actuelle": 89.3,
+  "benefice_total": -10.7,
+  "mises_totales": 133.0,
+  "gains_totaux": 122.3,
   "mises_en_cours": 0.0,
   "paris": [
     {
@@ -2689,9 +2689,11 @@
       "exact_score_prediction": "2-0",
       "stake": 1.0,
       "potential_return": 1.12,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.12,
+      "status": "WON",
+      "result": "4-1",
+      "returned_amount": 1.12,
+      "settled_at": "2026-12-06T05:28:01.925792+00:00"
     },
     {
       "bet_id": "559605:1X",
@@ -5597,9 +5599,11 @@
       "exact_score_prediction": "2-0",
       "stake": 1.0,
       "potential_return": 1.12,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.12,
+      "status": "WON",
+      "result": "4-1",
+      "returned_amount": 1.12,
+      "settled_at": "2026-12-06T05:28:01.925792+00:00"
     },
     {
       "bet_id": "559605:1X",
@@ -7141,6 +7145,16 @@
       "stake": 1.0,
       "profit": 0.24,
       "settled_at": "2026-12-05T23:44:52.911635+00:00"
+    },
+    {
+      "bet_id": "564773:1X",
+      "match": "FC Barcelona - RC Celta de Vigo",
+      "market": "1X",
+      "result": "4-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.12,
+      "settled_at": "2026-12-06T05:28:01.925792+00:00"
     }
   ],
   "backtests": [
@@ -12007,13 +12021,127 @@
       "profit_simulated": 0.25,
       "created_at": "2026-12-05T23:44:54.590200+00:00",
       "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:564773:1X",
+      "match_id": 564773,
+      "date": "2026-12-05",
+      "competition": "PD",
+      "competition_name": "Liga",
+      "home_team": "FC Barcelona",
+      "away_team": "RC Celta de Vigo",
+      "market": "1X",
+      "probability": 0.8907,
+      "estimated_odds": 1.12,
+      "predicted_score": "2-0",
+      "actual_score": "4-1",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.12,
+      "created_at": "2026-12-06T05:28:07.353468+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:564777:Under 3.5",
+      "match_id": 564777,
+      "date": "2026-12-05",
+      "competition": "PD",
+      "competition_name": "Liga",
+      "home_team": "Rayo Vallecano de Madrid",
+      "away_team": "Levante UD",
+      "market": "Under 3.5",
+      "probability": 0.7857,
+      "estimated_odds": 1.27,
+      "predicted_score": "1-1",
+      "actual_score": "2-1",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.27,
+      "created_at": "2026-12-06T05:28:07.353142+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:558507:X2",
+      "match_id": 558507,
+      "date": "2026-12-05",
+      "competition": "SA",
+      "competition_name": "Serie A",
+      "home_team": "AC Monza",
+      "away_team": "Como 1907",
+      "market": "X2",
+      "probability": 0.7804,
+      "estimated_odds": 1.28,
+      "predicted_score": "1-1",
+      "actual_score": "2-0",
+      "stake_simulated": 1.0,
+      "status": "LOST",
+      "profit_simulated": -1.0,
+      "created_at": "2026-12-06T05:28:07.354844+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:560680:Under 3.5",
+      "match_id": 560680,
+      "date": "2026-12-05",
+      "competition": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Nottingham Forest FC",
+      "away_team": "Brighton & Hove Albion FC",
+      "market": "Under 3.5",
+      "probability": 0.7803,
+      "estimated_odds": 1.28,
+      "predicted_score": "1-1",
+      "actual_score": "0-0",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.28,
+      "created_at": "2026-12-06T05:28:07.352490+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:559611:1X",
+      "match_id": 559611,
+      "date": "2026-12-05",
+      "competition": "FL1",
+      "competition_name": "Ligue 1",
+      "home_team": "Paris FC",
+      "away_team": "Le Mans FC",
+      "market": "1X",
+      "probability": 0.7753,
+      "estimated_odds": 1.29,
+      "predicted_score": "1-1",
+      "actual_score": "0-0",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.29,
+      "created_at": "2026-12-06T05:28:07.351249+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:564772:1X",
+      "match_id": 564772,
+      "date": "2026-12-05",
+      "competition": "PD",
+      "competition_name": "Liga",
+      "home_team": "Real Racing Club de Santander",
+      "away_team": "RC Deportivo La Coruña",
+      "market": "1X",
+      "probability": 0.7748,
+      "estimated_odds": 1.29,
+      "predicted_score": "2-1",
+      "actual_score": "1-2",
+      "stake_simulated": 1.0,
+      "status": "LOST",
+      "profit_simulated": -1.0,
+      "created_at": "2026-12-06T05:28:07.352980+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
     }
   ],
   "created_at": "2026-10-26T18:11:41.354906+00:00",
-  "bankroll": 89.18,
+  "bankroll": 89.3,
   "initial_bankroll": 100.0,
   "starting_bankroll": 100.0,
-  "profit": -10.82,
+  "profit": -10.7,
   "historique": [
     {
       "bet_id": "559648:Over 1.5",
@@ -13334,15 +13462,25 @@
       "stake": 1.0,
       "profit": 0.24,
       "settled_at": "2026-12-05T23:44:52.911635+00:00"
+    },
+    {
+      "bet_id": "564773:1X",
+      "match": "FC Barcelona - RC Celta de Vigo",
+      "market": "1X",
+      "result": "4-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.12,
+      "settled_at": "2026-12-06T05:28:01.925792+00:00"
     }
   ],
   "statistiques": {
     "total_paris": 139,
-    "paris_gagnes": 98,
+    "paris_gagnes": 99,
     "paris_perdus": 34,
-    "paris_en_attente": 7,
-    "taux_reussite": 74.24
+    "paris_en_attente": 6,
+    "taux_reussite": 74.44
   },
-  "derniere_mise_a_jour": "2026-12-05T23:44:54.639137+00:00",
-  "updated_at": "2026-12-05T23:44:54.639140+00:00"
+  "derniere_mise_a_jour": "2026-12-06T05:28:07.368743+00:00",
+  "updated_at": "2026-12-06T05:28:07.368750+00:00"
 }
