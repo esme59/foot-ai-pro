@@ -1,10 +1,10 @@
 {
   "version": 10,
   "bankroll_initiale": 100.0,
-  "bankroll_actuelle": 89.15,
-  "benefice_total": -10.85,
-  "mises_totales": 138.0,
-  "gains_totaux": 127.15,
+  "bankroll_actuelle": 89.36,
+  "benefice_total": -10.64,
+  "mises_totales": 139.0,
+  "gains_totaux": 128.36,
   "mises_en_cours": 0.0,
   "paris": [
     {
@@ -2836,9 +2836,11 @@
       "exact_score_prediction": "0-1",
       "stake": 1.0,
       "potential_return": 1.21,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.21,
+      "status": "WON",
+      "result": "0-1",
+      "returned_amount": 1.21,
+      "settled_at": "2026-12-07T05:50:45.954213+00:00"
     },
     {
       "bet_id": "560675:Under 3.5",
@@ -5813,9 +5815,11 @@
       "exact_score_prediction": "0-1",
       "stake": 1.0,
       "potential_return": 1.21,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.21,
+      "status": "WON",
+      "result": "0-1",
+      "returned_amount": 1.21,
+      "settled_at": "2026-12-07T05:50:45.954213+00:00"
     },
     {
       "bet_id": "560675:Under 3.5",
@@ -7339,6 +7343,16 @@
       "stake": 1.0,
       "profit": 0.26,
       "settled_at": "2026-12-06T23:50:39.088644+00:00"
+    },
+    {
+      "bet_id": "565876:X2",
+      "match": "FC Schalke 04 - Borussia Dortmund",
+      "market": "X2",
+      "result": "0-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.21,
+      "settled_at": "2026-12-07T05:50:45.954213+00:00"
     }
   ],
   "backtests": [
@@ -12547,13 +12561,127 @@
       "profit_simulated": 0.29,
       "created_at": "2026-12-06T23:50:40.554639+00:00",
       "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:565876:X2",
+      "match_id": 565876,
+      "date": "2026-12-06",
+      "competition": "BL1",
+      "competition_name": "Bundesliga",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Dortmund",
+      "market": "X2",
+      "probability": 0.8241,
+      "estimated_odds": 1.21,
+      "predicted_score": "0-1",
+      "actual_score": "0-1",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.21,
+      "created_at": "2026-12-07T05:50:48.892615+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:560672:Under 3.5",
+      "match_id": 560672,
+      "date": "2026-12-06",
+      "competition": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Tottenham Hotspur FC",
+      "away_team": "Arsenal FC",
+      "market": "Under 3.5",
+      "probability": 0.7703,
+      "estimated_odds": 1.3,
+      "predicted_score": "1-1",
+      "actual_score": "1-1",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.3,
+      "created_at": "2026-12-07T05:50:48.891724+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:558500:1X",
+      "match_id": 558500,
+      "date": "2026-12-06",
+      "competition": "SA",
+      "competition_name": "Serie A",
+      "home_team": "Juventus FC",
+      "away_team": "Udinese Calcio",
+      "market": "1X",
+      "probability": 0.7645,
+      "estimated_odds": 1.31,
+      "predicted_score": "1-1",
+      "actual_score": "4-0",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.31,
+      "created_at": "2026-12-07T05:50:48.893301+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:560681:Under 3.5",
+      "match_id": 560681,
+      "date": "2026-12-06",
+      "competition": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Everton FC",
+      "away_team": "Fulham FC",
+      "market": "Under 3.5",
+      "probability": 0.7548,
+      "estimated_odds": 1.32,
+      "predicted_score": "1-1",
+      "actual_score": "2-2",
+      "stake_simulated": 1.0,
+      "status": "LOST",
+      "profit_simulated": -1.0,
+      "created_at": "2026-12-07T05:50:48.891573+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:565880:X2",
+      "match_id": 565880,
+      "date": "2026-12-06",
+      "competition": "BL1",
+      "competition_name": "Bundesliga",
+      "home_team": "SV 07 Elversberg",
+      "away_team": "VfB Stuttgart",
+      "market": "X2",
+      "probability": 0.7483,
+      "estimated_odds": 1.34,
+      "predicted_score": "1-1",
+      "actual_score": "5-2",
+      "stake_simulated": 1.0,
+      "status": "LOST",
+      "profit_simulated": -1.0,
+      "created_at": "2026-12-07T05:50:48.892746+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:564775:X2",
+      "match_id": 564775,
+      "date": "2026-12-06",
+      "competition": "PD",
+      "competition_name": "Liga",
+      "home_team": "Athletic Club",
+      "away_team": "Real Madrid CF",
+      "market": "X2",
+      "probability": 0.7257,
+      "estimated_odds": 1.38,
+      "predicted_score": "1-2",
+      "actual_score": "1-1",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.38,
+      "created_at": "2026-12-07T05:50:48.892100+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
     }
   ],
   "created_at": "2026-10-26T18:11:41.354906+00:00",
-  "bankroll": 89.15,
+  "bankroll": 89.36,
   "initial_bankroll": 100.0,
   "starting_bankroll": 100.0,
-  "profit": -10.85,
+  "profit": -10.64,
   "historique": [
     {
       "bet_id": "559648:Over 1.5",
@@ -13934,15 +14062,25 @@
       "stake": 1.0,
       "profit": 0.26,
       "settled_at": "2026-12-06T23:50:39.088644+00:00"
+    },
+    {
+      "bet_id": "565876:X2",
+      "match": "FC Schalke 04 - Borussia Dortmund",
+      "market": "X2",
+      "result": "0-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.21,
+      "settled_at": "2026-12-07T05:50:45.954213+00:00"
     }
   ],
   "statistiques": {
     "total_paris": 142,
-    "paris_gagnes": 103,
+    "paris_gagnes": 104,
     "paris_perdus": 35,
-    "paris_en_attente": 4,
-    "taux_reussite": 74.64
+    "paris_en_attente": 3,
+    "taux_reussite": 74.82
   },
-  "derniere_mise_a_jour": "2026-12-06T23:50:40.606402+00:00",
-  "updated_at": "2026-12-06T23:50:40.606408+00:00"
+  "derniere_mise_a_jour": "2026-12-07T05:50:48.902885+00:00",
+  "updated_at": "2026-12-07T05:50:48.902889+00:00"
 }
