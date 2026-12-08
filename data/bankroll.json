@@ -1,10 +1,10 @@
 {
   "version": 10,
   "bankroll_initiale": 100.0,
-  "bankroll_actuelle": 90.55,
-  "benefice_total": -9.45,
-  "mises_totales": 142.0,
-  "gains_totaux": 132.55,
+  "bankroll_actuelle": 90.83,
+  "benefice_total": -9.17,
+  "mises_totales": 143.0,
+  "gains_totaux": 133.83,
   "mises_en_cours": 0.0,
   "paris": [
     {
@@ -3099,9 +3099,11 @@
       "exact_score_prediction": "2-1",
       "stake": 1.0,
       "potential_return": 1.28,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.28,
+      "status": "WON",
+      "result": "4-2",
+      "returned_amount": 1.28,
+      "settled_at": "2026-12-08T21:05:42.130179+00:00"
     }
   ],
   "last_updated": "2026-10-26T17:56:44.745862+01:00",
@@ -6198,9 +6200,11 @@
       "exact_score_prediction": "2-1",
       "stake": 1.0,
       "potential_return": 1.28,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.28,
+      "status": "WON",
+      "result": "4-2",
+      "returned_amount": 1.28,
+      "settled_at": "2026-12-08T21:05:42.130179+00:00"
     }
   ],
   "history": [
@@ -7623,6 +7627,16 @@
       "stake": 1.0,
       "profit": 0.39,
       "settled_at": "2026-12-08T06:57:52.722799+00:00"
+    },
+    {
+      "bet_id": "575413:Over 2.5",
+      "match": "Villarreal CF - Sabah FK",
+      "market": "Over 2.5",
+      "result": "4-2",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.28,
+      "settled_at": "2026-12-08T21:05:42.130179+00:00"
     }
   ],
   "backtests": [
@@ -13081,10 +13095,10 @@
     }
   ],
   "created_at": "2026-10-26T18:11:41.354906+00:00",
-  "bankroll": 90.55,
+  "bankroll": 90.83,
   "initial_bankroll": 100.0,
   "starting_bankroll": 100.0,
-  "profit": -9.45,
+  "profit": -9.17,
   "historique": [
     {
       "bet_id": "559648:Over 1.5",
@@ -14505,15 +14519,25 @@
       "stake": 1.0,
       "profit": 0.39,
       "settled_at": "2026-12-08T06:57:52.722799+00:00"
+    },
+    {
+      "bet_id": "575413:Over 2.5",
+      "match": "Villarreal CF - Sabah FK",
+      "market": "Over 2.5",
+      "result": "4-2",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.28,
+      "settled_at": "2026-12-08T21:05:42.130179+00:00"
     }
   ],
   "statistiques": {
     "total_paris": 148,
-    "paris_gagnes": 107,
+    "paris_gagnes": 108,
     "paris_perdus": 35,
-    "paris_en_attente": 6,
-    "taux_reussite": 75.35
+    "paris_en_attente": 5,
+    "taux_reussite": 75.52
   },
-  "derniere_mise_a_jour": "2026-12-08T06:57:54.294021+00:00",
-  "updated_at": "2026-12-08T06:57:54.294028+00:00"
+  "derniere_mise_a_jour": "2026-12-08T21:05:42.159467+00:00",
+  "updated_at": "2026-12-08T21:05:42.159473+00:00"
 }
