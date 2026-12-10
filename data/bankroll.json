@@ -13702,6 +13702,63 @@
       "profit_simulated": -1.0,
       "created_at": "2026-12-10T02:12:41.655830+00:00",
       "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:575290:X2",
+      "match_id": 575290,
+      "date": "2026-12-09",
+      "competition": "CL",
+      "competition_name": "Ligue des champions",
+      "home_team": "PSV",
+      "away_team": "Club Atlético de Madrid",
+      "market": "X2",
+      "probability": 0.7929,
+      "estimated_odds": 1.26,
+      "predicted_score": "0-1",
+      "actual_score": "1-1",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.26,
+      "created_at": "2026-12-10T17:37:37.972807+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:575322:Under 3.5",
+      "match_id": 575322,
+      "date": "2026-12-09",
+      "competition": "CL",
+      "competition_name": "Ligue des champions",
+      "home_team": "VfB Stuttgart",
+      "away_team": "Lille OSC",
+      "market": "Under 3.5",
+      "probability": 0.7239,
+      "estimated_odds": 1.38,
+      "predicted_score": "1-1",
+      "actual_score": "0-1",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.38,
+      "created_at": "2026-12-10T17:37:37.973756+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:575286:X2",
+      "match_id": 575286,
+      "date": "2026-12-09",
+      "competition": "CL",
+      "competition_name": "Ligue des champions",
+      "home_team": "Borussia Dortmund",
+      "away_team": "FC Internazionale Milano",
+      "market": "X2",
+      "probability": 0.7176,
+      "estimated_odds": 1.39,
+      "predicted_score": "1-1",
+      "actual_score": "2-1",
+      "stake_simulated": 1.0,
+      "status": "LOST",
+      "profit_simulated": -1.0,
+      "created_at": "2026-12-10T17:37:37.972535+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
     }
   ],
   "created_at": "2026-10-26T18:11:41.354906+00:00",
@@ -15258,6 +15315,6 @@
     "paris_en_attente": 0,
     "taux_reussite": 74.68
   },
-  "derniere_mise_a_jour": "2026-12-10T02:12:41.671660+00:00",
-  "updated_at": "2026-12-10T02:12:41.671667+00:00"
+  "derniere_mise_a_jour": "2026-12-10T17:37:37.987212+00:00",
+  "updated_at": "2026-12-10T17:37:37.987217+00:00"
 }
