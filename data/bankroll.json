@@ -1,10 +1,10 @@
 {
   "version": 10,
   "bankroll_initiale": 100.0,
-  "bankroll_actuelle": 89.4,
-  "benefice_total": -10.6,
-  "mises_totales": 148.0,
-  "gains_totaux": 137.4,
+  "bankroll_actuelle": 88.18,
+  "benefice_total": -11.82,
+  "mises_totales": 154.0,
+  "gains_totaux": 142.18,
   "mises_en_cours": 0.0,
   "paris": [
     {
@@ -3130,9 +3130,11 @@
       "exact_score_prediction": "0-2",
       "stake": 1.0,
       "potential_return": 1.11,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "4-0",
+      "returned_amount": 0.0,
+      "settled_at": "2026-12-10T02:12:41.640399+00:00"
     },
     {
       "bet_id": "575423:X2",
@@ -3149,9 +3151,11 @@
       "exact_score_prediction": "0-1",
       "stake": 1.0,
       "potential_return": 1.13,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.13,
+      "status": "WON",
+      "result": "0-3",
+      "returned_amount": 1.13,
+      "settled_at": "2026-12-10T02:12:41.640530+00:00"
     },
     {
       "bet_id": "575280:Over 2.5",
@@ -3168,9 +3172,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.19,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.19,
+      "status": "WON",
+      "result": "2-4",
+      "returned_amount": 1.19,
+      "settled_at": "2026-12-10T02:12:41.640562+00:00"
     },
     {
       "bet_id": "575295:Over 2.5",
@@ -3187,9 +3193,11 @@
       "exact_score_prediction": "2-1",
       "stake": 1.0,
       "potential_return": 1.2,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.2,
+      "status": "WON",
+      "result": "1-2",
+      "returned_amount": 1.2,
+      "settled_at": "2026-12-10T02:12:41.640587+00:00"
     },
     {
       "bet_id": "575317:Over 2.5",
@@ -3206,9 +3214,11 @@
       "exact_score_prediction": "2-1",
       "stake": 1.0,
       "potential_return": 1.26,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.26,
+      "status": "WON",
+      "result": "2-2",
+      "returned_amount": 1.26,
+      "settled_at": "2026-12-10T02:12:41.640610+00:00"
     },
     {
       "bet_id": "575422:Over 2.5",
@@ -3225,9 +3235,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.26,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "0-0",
+      "returned_amount": 0.0,
+      "settled_at": "2026-12-10T02:12:41.640630+00:00"
     }
   ],
   "last_updated": "2026-10-26T17:56:44.745862+01:00",
@@ -6355,9 +6367,11 @@
       "exact_score_prediction": "0-2",
       "stake": 1.0,
       "potential_return": 1.11,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "4-0",
+      "returned_amount": 0.0,
+      "settled_at": "2026-12-10T02:12:41.640399+00:00"
     },
     {
       "bet_id": "575423:X2",
@@ -6374,9 +6388,11 @@
       "exact_score_prediction": "0-1",
       "stake": 1.0,
       "potential_return": 1.13,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.13,
+      "status": "WON",
+      "result": "0-3",
+      "returned_amount": 1.13,
+      "settled_at": "2026-12-10T02:12:41.640530+00:00"
     },
     {
       "bet_id": "575280:Over 2.5",
@@ -6393,9 +6409,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.19,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.19,
+      "status": "WON",
+      "result": "2-4",
+      "returned_amount": 1.19,
+      "settled_at": "2026-12-10T02:12:41.640562+00:00"
     },
     {
       "bet_id": "575295:Over 2.5",
@@ -6412,9 +6430,11 @@
       "exact_score_prediction": "2-1",
       "stake": 1.0,
       "potential_return": 1.2,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.2,
+      "status": "WON",
+      "result": "1-2",
+      "returned_amount": 1.2,
+      "settled_at": "2026-12-10T02:12:41.640587+00:00"
     },
     {
       "bet_id": "575317:Over 2.5",
@@ -6431,9 +6451,11 @@
       "exact_score_prediction": "2-1",
       "stake": 1.0,
       "potential_return": 1.26,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.26,
+      "status": "WON",
+      "result": "2-2",
+      "returned_amount": 1.26,
+      "settled_at": "2026-12-10T02:12:41.640610+00:00"
     },
     {
       "bet_id": "575422:Over 2.5",
@@ -6450,9 +6472,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.26,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "0-0",
+      "returned_amount": 0.0,
+      "settled_at": "2026-12-10T02:12:41.640630+00:00"
     }
   ],
   "history": [
@@ -7935,6 +7959,66 @@
       "stake": 1.0,
       "profit": -1.0,
       "settled_at": "2026-12-09T09:10:32.070822+00:00"
+    },
+    {
+      "bet_id": "575315:X2",
+      "match": "Racing Club de Lens - FK Bodø/Glimt",
+      "market": "X2",
+      "result": "4-0",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-12-10T02:12:41.640399+00:00"
+    },
+    {
+      "bet_id": "575423:X2",
+      "match": "ŠK Slovan Bratislava - FK Shakhtar Donetsk",
+      "market": "X2",
+      "result": "0-3",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.13,
+      "settled_at": "2026-12-10T02:12:41.640530+00:00"
+    },
+    {
+      "bet_id": "575280:Over 2.5",
+      "match": "Arsenal FC - Real Madrid CF",
+      "market": "Over 2.5",
+      "result": "2-4",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.19,
+      "settled_at": "2026-12-10T02:12:41.640562+00:00"
+    },
+    {
+      "bet_id": "575295:Over 2.5",
+      "match": "Liverpool FC - FC Porto",
+      "market": "Over 2.5",
+      "result": "1-2",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.2,
+      "settled_at": "2026-12-10T02:12:41.640587+00:00"
+    },
+    {
+      "bet_id": "575317:Over 2.5",
+      "match": "LASK Linz - Fenerbahçe SK",
+      "market": "Over 2.5",
+      "result": "2-2",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.26,
+      "settled_at": "2026-12-10T02:12:41.640610+00:00"
+    },
+    {
+      "bet_id": "575422:Over 2.5",
+      "match": "Real Betis Balompié - Como 1907",
+      "market": "Over 2.5",
+      "result": "0-0",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-12-10T02:12:41.640630+00:00"
     }
   ],
   "backtests": [
@@ -13504,13 +13588,127 @@
       "profit_simulated": 0.28,
       "created_at": "2026-12-09T09:10:32.090608+00:00",
       "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:575315:X2",
+      "match_id": 575315,
+      "date": "2026-12-09",
+      "competition": "CL",
+      "competition_name": "Ligue des champions",
+      "home_team": "Racing Club de Lens",
+      "away_team": "FK Bodø/Glimt",
+      "market": "X2",
+      "probability": 0.8981,
+      "estimated_odds": 1.11,
+      "predicted_score": "0-2",
+      "actual_score": "4-0",
+      "stake_simulated": 1.0,
+      "status": "LOST",
+      "profit_simulated": -1.0,
+      "created_at": "2026-12-10T02:12:41.657166+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:575423:X2",
+      "match_id": 575423,
+      "date": "2026-12-09",
+      "competition": "CL",
+      "competition_name": "Ligue des champions",
+      "home_team": "ŠK Slovan Bratislava",
+      "away_team": "FK Shakhtar Donetsk",
+      "market": "X2",
+      "probability": 0.8819,
+      "estimated_odds": 1.13,
+      "predicted_score": "0-1",
+      "actual_score": "0-3",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.13,
+      "created_at": "2026-12-10T02:12:41.656053+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:575280:Over 2.5",
+      "match_id": 575280,
+      "date": "2026-12-09",
+      "competition": "CL",
+      "competition_name": "Ligue des champions",
+      "home_team": "Arsenal FC",
+      "away_team": "Real Madrid CF",
+      "market": "Over 2.5",
+      "probability": 0.8418,
+      "estimated_odds": 1.19,
+      "predicted_score": "1-2",
+      "actual_score": "2-4",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.19,
+      "created_at": "2026-12-10T02:12:41.656273+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:575295:Over 2.5",
+      "match_id": 575295,
+      "date": "2026-12-09",
+      "competition": "CL",
+      "competition_name": "Ligue des champions",
+      "home_team": "Liverpool FC",
+      "away_team": "FC Porto",
+      "market": "Over 2.5",
+      "probability": 0.8346,
+      "estimated_odds": 1.2,
+      "predicted_score": "2-1",
+      "actual_score": "1-2",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.2,
+      "created_at": "2026-12-10T02:12:41.656950+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:575317:Over 2.5",
+      "match_id": 575317,
+      "date": "2026-12-09",
+      "competition": "CL",
+      "competition_name": "Ligue des champions",
+      "home_team": "LASK Linz",
+      "away_team": "Fenerbahçe SK",
+      "market": "Over 2.5",
+      "probability": 0.7967,
+      "estimated_odds": 1.26,
+      "predicted_score": "2-1",
+      "actual_score": "2-2",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.26,
+      "created_at": "2026-12-10T02:12:41.657388+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:575422:Over 2.5",
+      "match_id": 575422,
+      "date": "2026-12-09",
+      "competition": "CL",
+      "competition_name": "Ligue des champions",
+      "home_team": "Real Betis Balompié",
+      "away_team": "Como 1907",
+      "market": "Over 2.5",
+      "probability": 0.794,
+      "estimated_odds": 1.26,
+      "predicted_score": "1-2",
+      "actual_score": "0-0",
+      "stake_simulated": 1.0,
+      "status": "LOST",
+      "profit_simulated": -1.0,
+      "created_at": "2026-12-10T02:12:41.655830+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
     }
   ],
   "created_at": "2026-10-26T18:11:41.354906+00:00",
-  "bankroll": 89.4,
+  "bankroll": 88.18,
   "initial_bankroll": 100.0,
   "starting_bankroll": 100.0,
-  "profit": -10.6,
+  "profit": -11.82,
   "historique": [
     {
       "bet_id": "559648:Over 1.5",
@@ -14991,15 +15189,75 @@
       "stake": 1.0,
       "profit": -1.0,
       "settled_at": "2026-12-09T09:10:32.070822+00:00"
+    },
+    {
+      "bet_id": "575315:X2",
+      "match": "Racing Club de Lens - FK Bodø/Glimt",
+      "market": "X2",
+      "result": "4-0",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-12-10T02:12:41.640399+00:00"
+    },
+    {
+      "bet_id": "575423:X2",
+      "match": "ŠK Slovan Bratislava - FK Shakhtar Donetsk",
+      "market": "X2",
+      "result": "0-3",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.13,
+      "settled_at": "2026-12-10T02:12:41.640530+00:00"
+    },
+    {
+      "bet_id": "575280:Over 2.5",
+      "match": "Arsenal FC - Real Madrid CF",
+      "market": "Over 2.5",
+      "result": "2-4",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.19,
+      "settled_at": "2026-12-10T02:12:41.640562+00:00"
+    },
+    {
+      "bet_id": "575295:Over 2.5",
+      "match": "Liverpool FC - FC Porto",
+      "market": "Over 2.5",
+      "result": "1-2",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.2,
+      "settled_at": "2026-12-10T02:12:41.640587+00:00"
+    },
+    {
+      "bet_id": "575317:Over 2.5",
+      "match": "LASK Linz - Fenerbahçe SK",
+      "market": "Over 2.5",
+      "result": "2-2",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.26,
+      "settled_at": "2026-12-10T02:12:41.640610+00:00"
+    },
+    {
+      "bet_id": "575422:Over 2.5",
+      "match": "Real Betis Balompié - Como 1907",
+      "market": "Over 2.5",
+      "result": "0-0",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-12-10T02:12:41.640630+00:00"
     }
   ],
   "statistiques": {
     "total_paris": 154,
-    "paris_gagnes": 111,
-    "paris_perdus": 37,
-    "paris_en_attente": 6,
-    "taux_reussite": 75.0
+    "paris_gagnes": 115,
+    "paris_perdus": 39,
+    "paris_en_attente": 0,
+    "taux_reussite": 74.68
   },
-  "derniere_mise_a_jour": "2026-12-09T09:10:32.189826+00:00",
-  "updated_at": "2026-12-09T09:10:32.189832+00:00"
+  "derniere_mise_a_jour": "2026-12-10T02:12:41.671660+00:00",
+  "updated_at": "2026-12-10T02:12:41.671667+00:00"
 }
