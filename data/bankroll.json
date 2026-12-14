@@ -1,10 +1,10 @@
 {
   "version": 10,
   "bankroll_initiale": 100.0,
-  "bankroll_actuelle": 87.19,
-  "benefice_total": -12.81,
-  "mises_totales": 169.0,
-  "gains_totaux": 156.19,
+  "bankroll_actuelle": 87.45,
+  "benefice_total": -12.55,
+  "mises_totales": 170.0,
+  "gains_totaux": 157.45,
   "mises_en_cours": 0.0,
   "paris": [
     {
@@ -3550,9 +3550,11 @@
       "exact_score_prediction": "2-2",
       "stake": 1.0,
       "potential_return": 1.26,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.26,
+      "status": "WON",
+      "result": "2-1",
+      "returned_amount": 1.26,
+      "settled_at": "2026-12-14T18:22:56.157433+00:00"
     },
     {
       "bet_id": "560688:Under 3.5",
@@ -7197,9 +7199,11 @@
       "exact_score_prediction": "2-2",
       "stake": 1.0,
       "potential_return": 1.26,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.26,
+      "status": "WON",
+      "result": "2-1",
+      "returned_amount": 1.26,
+      "settled_at": "2026-12-14T18:22:56.157433+00:00"
     },
     {
       "bet_id": "560688:Under 3.5",
@@ -8989,6 +8993,16 @@
       "stake": 1.0,
       "profit": 0.25,
       "settled_at": "2026-12-14T00:26:58.746315+00:00"
+    },
+    {
+      "bet_id": "558498:Over 2.5",
+      "match": "SS Lazio - AS Roma",
+      "market": "Over 2.5",
+      "result": "2-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.26,
+      "settled_at": "2026-12-14T18:22:56.157433+00:00"
     }
   ],
   "backtests": [
@@ -14976,13 +14990,127 @@
       "profit_simulated": 0.29,
       "created_at": "2026-12-14T00:27:03.462002+00:00",
       "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:558498:Over 2.5",
+      "match_id": 558498,
+      "date": "2026-12-13",
+      "competition": "SA",
+      "competition_name": "Serie A",
+      "home_team": "SS Lazio",
+      "away_team": "AS Roma",
+      "market": "Over 2.5",
+      "probability": 0.7929,
+      "estimated_odds": 1.26,
+      "predicted_score": "2-2",
+      "actual_score": "2-1",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.26,
+      "created_at": "2026-12-14T18:22:57.754536+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:565891:X2",
+      "match_id": 565891,
+      "date": "2026-12-13",
+      "competition": "BL1",
+      "competition_name": "Bundesliga",
+      "home_team": "TSG 1899 Hoffenheim",
+      "away_team": "FC Bayern München",
+      "market": "X2",
+      "probability": 0.7643,
+      "estimated_odds": 1.31,
+      "predicted_score": "1-1",
+      "actual_score": "3-1",
+      "stake_simulated": 1.0,
+      "status": "LOST",
+      "profit_simulated": -1.0,
+      "created_at": "2026-12-14T18:22:57.754163+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:558495:Over 2.5",
+      "match_id": 558495,
+      "date": "2026-12-13",
+      "competition": "SA",
+      "competition_name": "Serie A",
+      "home_team": "FC Internazionale Milano",
+      "away_team": "Torino FC",
+      "market": "Over 2.5",
+      "probability": 0.7623,
+      "estimated_odds": 1.31,
+      "predicted_score": "2-1",
+      "actual_score": "3-3",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.31,
+      "created_at": "2026-12-14T18:22:57.754679+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:560683:Over 2.5",
+      "match_id": 560683,
+      "date": "2026-12-13",
+      "competition": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Crystal Palace FC",
+      "away_team": "Manchester United FC",
+      "market": "Over 2.5",
+      "probability": 0.7585,
+      "estimated_odds": 1.32,
+      "predicted_score": "2-1",
+      "actual_score": "2-1",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.32,
+      "created_at": "2026-12-14T18:22:57.753143+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:559600:Over 2.5",
+      "match_id": 559600,
+      "date": "2026-12-13",
+      "competition": "FL1",
+      "competition_name": "Ligue 1",
+      "home_team": "Stade Rennais FC 1901",
+      "away_team": "AS Monaco FC",
+      "market": "Over 2.5",
+      "probability": 0.75,
+      "estimated_odds": 1.33,
+      "predicted_score": "1-1",
+      "actual_score": "4-2",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.33,
+      "created_at": "2026-12-14T18:22:57.752165+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:558489:X2",
+      "match_id": 558489,
+      "date": "2026-12-13",
+      "competition": "SA",
+      "competition_name": "Serie A",
+      "home_team": "SSC Napoli",
+      "away_team": "AC Milan",
+      "market": "X2",
+      "probability": 0.7486,
+      "estimated_odds": 1.34,
+      "predicted_score": "1-1",
+      "actual_score": "1-1",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.34,
+      "created_at": "2026-12-14T18:22:57.754970+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
     }
   ],
   "created_at": "2026-10-26T18:11:41.354906+00:00",
-  "bankroll": 87.19,
+  "bankroll": 87.45,
   "initial_bankroll": 100.0,
   "starting_bankroll": 100.0,
-  "profit": -12.81,
+  "profit": -12.55,
   "historique": [
     {
       "bet_id": "559648:Over 1.5",
@@ -16673,15 +16801,25 @@
       "stake": 1.0,
       "profit": 0.25,
       "settled_at": "2026-12-14T00:26:58.746315+00:00"
+    },
+    {
+      "bet_id": "558498:Over 2.5",
+      "match": "SS Lazio - AS Roma",
+      "market": "Over 2.5",
+      "result": "2-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.26,
+      "settled_at": "2026-12-14T18:22:56.157433+00:00"
     }
   ],
   "statistiques": {
     "total_paris": 174,
-    "paris_gagnes": 126,
+    "paris_gagnes": 127,
     "paris_perdus": 43,
-    "paris_en_attente": 5,
-    "taux_reussite": 74.56
+    "paris_en_attente": 4,
+    "taux_reussite": 74.71
   },
-  "derniere_mise_a_jour": "2026-12-14T00:27:03.536675+00:00",
-  "updated_at": "2026-12-14T00:27:03.536683+00:00"
+  "derniere_mise_a_jour": "2026-12-14T18:22:57.766135+00:00",
+  "updated_at": "2026-12-14T18:22:57.766139+00:00"
 }
