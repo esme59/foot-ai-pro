@@ -1,10 +1,10 @@
 {
   "version": 10,
   "bankroll_initiale": 100.0,
-  "bankroll_actuelle": 87.45,
-  "benefice_total": -12.55,
-  "mises_totales": 170.0,
-  "gains_totaux": 157.45,
+  "bankroll_actuelle": 87.35,
+  "benefice_total": -12.65,
+  "mises_totales": 174.0,
+  "gains_totaux": 161.35,
   "mises_en_cours": 0.0,
   "paris": [
     {
@@ -3592,9 +3592,11 @@
       "exact_score_prediction": "1-0",
       "stake": 1.0,
       "potential_return": 1.2,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.2,
+      "status": "WON",
+      "result": "1-1",
+      "returned_amount": 1.2,
+      "settled_at": "2026-12-16T08:19:06.646018+00:00"
     },
     {
       "bet_id": "560684:Under 3.5",
@@ -3611,9 +3613,11 @@
       "exact_score_prediction": "1-1",
       "stake": 1.0,
       "potential_return": 1.31,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.31,
+      "status": "WON",
+      "result": "2-0",
+      "returned_amount": 1.31,
+      "settled_at": "2026-12-16T08:19:05.055511+00:00"
     },
     {
       "bet_id": "558496:1X",
@@ -3630,9 +3634,11 @@
       "exact_score_prediction": "1-1",
       "stake": 1.0,
       "potential_return": 1.37,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "1-2",
+      "returned_amount": 0.0,
+      "settled_at": "2026-12-16T08:19:09.787673+00:00"
     },
     {
       "bet_id": "558497:Over 2.5",
@@ -3649,9 +3655,11 @@
       "exact_score_prediction": "1-1",
       "stake": 1.0,
       "potential_return": 1.39,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.39,
+      "status": "WON",
+      "result": "3-0",
+      "returned_amount": 1.39,
+      "settled_at": "2026-12-16T08:19:09.787760+00:00"
     }
   ],
   "last_updated": "2026-10-26T17:56:44.745862+01:00",
@@ -7241,9 +7249,11 @@
       "exact_score_prediction": "1-0",
       "stake": 1.0,
       "potential_return": 1.2,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.2,
+      "status": "WON",
+      "result": "1-1",
+      "returned_amount": 1.2,
+      "settled_at": "2026-12-16T08:19:06.646018+00:00"
     },
     {
       "bet_id": "560684:Under 3.5",
@@ -7260,9 +7270,11 @@
       "exact_score_prediction": "1-1",
       "stake": 1.0,
       "potential_return": 1.31,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.31,
+      "status": "WON",
+      "result": "2-0",
+      "returned_amount": 1.31,
+      "settled_at": "2026-12-16T08:19:05.055511+00:00"
     },
     {
       "bet_id": "558496:1X",
@@ -7279,9 +7291,11 @@
       "exact_score_prediction": "1-1",
       "stake": 1.0,
       "potential_return": 1.37,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "1-2",
+      "returned_amount": 0.0,
+      "settled_at": "2026-12-16T08:19:09.787673+00:00"
     },
     {
       "bet_id": "558497:Over 2.5",
@@ -7298,9 +7312,11 @@
       "exact_score_prediction": "1-1",
       "stake": 1.0,
       "potential_return": 1.39,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.39,
+      "status": "WON",
+      "result": "3-0",
+      "returned_amount": 1.39,
+      "settled_at": "2026-12-16T08:19:09.787760+00:00"
     }
   ],
   "history": [
@@ -9003,6 +9019,46 @@
       "stake": 1.0,
       "profit": 0.26,
       "settled_at": "2026-12-14T18:22:56.157433+00:00"
+    },
+    {
+      "bet_id": "560684:Under 3.5",
+      "match": "Hull City AFC - Tottenham Hotspur FC",
+      "market": "Under 3.5",
+      "result": "2-0",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.31,
+      "settled_at": "2026-12-16T08:19:05.055511+00:00"
+    },
+    {
+      "bet_id": "564778:Under 3.5",
+      "match": "RCD Espanyol de Barcelona - RC Celta de Vigo",
+      "market": "Under 3.5",
+      "result": "1-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.2,
+      "settled_at": "2026-12-16T08:19:06.646018+00:00"
+    },
+    {
+      "bet_id": "558496:1X",
+      "match": "Juventus FC - AC Monza",
+      "market": "1X",
+      "result": "1-2",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-12-16T08:19:09.787673+00:00"
+    },
+    {
+      "bet_id": "558497:Over 2.5",
+      "match": "Atalanta BC - Genoa CFC",
+      "market": "Over 2.5",
+      "result": "3-0",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.39,
+      "settled_at": "2026-12-16T08:19:09.787760+00:00"
     }
   ],
   "backtests": [
@@ -15107,10 +15163,10 @@
     }
   ],
   "created_at": "2026-10-26T18:11:41.354906+00:00",
-  "bankroll": 87.45,
+  "bankroll": 87.35,
   "initial_bankroll": 100.0,
   "starting_bankroll": 100.0,
-  "profit": -12.55,
+  "profit": -12.65,
   "historique": [
     {
       "bet_id": "559648:Over 1.5",
@@ -16811,15 +16867,55 @@
       "stake": 1.0,
       "profit": 0.26,
       "settled_at": "2026-12-14T18:22:56.157433+00:00"
+    },
+    {
+      "bet_id": "560684:Under 3.5",
+      "match": "Hull City AFC - Tottenham Hotspur FC",
+      "market": "Under 3.5",
+      "result": "2-0",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.31,
+      "settled_at": "2026-12-16T08:19:05.055511+00:00"
+    },
+    {
+      "bet_id": "564778:Under 3.5",
+      "match": "RCD Espanyol de Barcelona - RC Celta de Vigo",
+      "market": "Under 3.5",
+      "result": "1-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.2,
+      "settled_at": "2026-12-16T08:19:06.646018+00:00"
+    },
+    {
+      "bet_id": "558496:1X",
+      "match": "Juventus FC - AC Monza",
+      "market": "1X",
+      "result": "1-2",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-12-16T08:19:09.787673+00:00"
+    },
+    {
+      "bet_id": "558497:Over 2.5",
+      "match": "Atalanta BC - Genoa CFC",
+      "market": "Over 2.5",
+      "result": "3-0",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.39,
+      "settled_at": "2026-12-16T08:19:09.787760+00:00"
     }
   ],
   "statistiques": {
     "total_paris": 174,
-    "paris_gagnes": 127,
-    "paris_perdus": 43,
-    "paris_en_attente": 4,
+    "paris_gagnes": 130,
+    "paris_perdus": 44,
+    "paris_en_attente": 0,
     "taux_reussite": 74.71
   },
-  "derniere_mise_a_jour": "2026-12-15T15:13:44.319080+00:00",
-  "updated_at": "2026-12-15T15:13:44.319083+00:00"
+  "derniere_mise_a_jour": "2026-12-16T08:19:11.316595+00:00",
+  "updated_at": "2026-12-16T08:19:11.316599+00:00"
 }
