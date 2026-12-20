@@ -1,10 +1,10 @@
 {
   "version": 10,
   "bankroll_initiale": 100.0,
-  "bankroll_actuelle": 90.52,
-  "benefice_total": -9.48,
-  "mises_totales": 185.0,
-  "gains_totaux": 175.52,
+  "bankroll_actuelle": 90.05,
+  "benefice_total": -9.95,
+  "mises_totales": 188.0,
+  "gains_totaux": 178.05,
   "mises_en_cours": 0.0,
   "paris": [
     {
@@ -3884,9 +3884,11 @@
       "exact_score_prediction": "2-1",
       "stake": 1.0,
       "potential_return": 1.19,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.19,
+      "status": "WON",
+      "result": "3-2",
+      "returned_amount": 1.19,
+      "settled_at": "2026-12-20T20:59:52.018684+00:00"
     },
     {
       "bet_id": "560693:Under 3.5",
@@ -3903,9 +3905,11 @@
       "exact_score_prediction": "1-0",
       "stake": 1.0,
       "potential_return": 1.22,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "4-0",
+      "returned_amount": 0.0,
+      "settled_at": "2026-12-20T20:59:52.018782+00:00"
     },
     {
       "bet_id": "564795:1X",
@@ -3964,9 +3968,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.34,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.34,
+      "status": "WON",
+      "result": "0-2",
+      "returned_amount": 1.34,
+      "settled_at": "2026-12-20T20:59:53.572218+00:00"
     }
   ],
   "last_updated": "2026-10-26T17:56:44.745862+01:00",
@@ -7848,9 +7854,11 @@
       "exact_score_prediction": "2-1",
       "stake": 1.0,
       "potential_return": 1.19,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.19,
+      "status": "WON",
+      "result": "3-2",
+      "returned_amount": 1.19,
+      "settled_at": "2026-12-20T20:59:52.018684+00:00"
     },
     {
       "bet_id": "560693:Under 3.5",
@@ -7867,9 +7875,11 @@
       "exact_score_prediction": "1-0",
       "stake": 1.0,
       "potential_return": 1.22,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "4-0",
+      "returned_amount": 0.0,
+      "settled_at": "2026-12-20T20:59:52.018782+00:00"
     },
     {
       "bet_id": "564795:1X",
@@ -7928,9 +7938,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.34,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.34,
+      "status": "WON",
+      "result": "0-2",
+      "returned_amount": 1.34,
+      "settled_at": "2026-12-20T20:59:53.572218+00:00"
     }
   ],
   "history": [
@@ -9783,6 +9795,36 @@
       "stake": 1.0,
       "profit": 0.33,
       "settled_at": "2026-12-20T16:42:45.091276+00:00"
+    },
+    {
+      "bet_id": "560699:1X",
+      "match": "Arsenal FC - Manchester United FC",
+      "market": "1X",
+      "result": "3-2",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.19,
+      "settled_at": "2026-12-20T20:59:52.018684+00:00"
+    },
+    {
+      "bet_id": "560693:Under 3.5",
+      "match": "Brighton & Hove Albion FC - Ipswich Town FC",
+      "market": "Under 3.5",
+      "result": "4-0",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-12-20T20:59:52.018782+00:00"
+    },
+    {
+      "bet_id": "564794:X2",
+      "match": "RC Celta de Vigo - Club Atlético de Madrid",
+      "market": "X2",
+      "result": "0-2",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.34,
+      "settled_at": "2026-12-20T20:59:53.572218+00:00"
     }
   ],
   "backtests": [
@@ -16267,10 +16309,10 @@
     }
   ],
   "created_at": "2026-10-26T18:11:41.354906+00:00",
-  "bankroll": 90.52,
+  "bankroll": 90.05,
   "initial_bankroll": 100.0,
   "starting_bankroll": 100.0,
-  "profit": -9.48,
+  "profit": -9.95,
   "historique": [
     {
       "bet_id": "559648:Over 1.5",
@@ -18121,15 +18163,45 @@
       "stake": 1.0,
       "profit": 0.33,
       "settled_at": "2026-12-20T16:42:45.091276+00:00"
+    },
+    {
+      "bet_id": "560699:1X",
+      "match": "Arsenal FC - Manchester United FC",
+      "market": "1X",
+      "result": "3-2",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.19,
+      "settled_at": "2026-12-20T20:59:52.018684+00:00"
+    },
+    {
+      "bet_id": "560693:Under 3.5",
+      "match": "Brighton & Hove Albion FC - Ipswich Town FC",
+      "market": "Under 3.5",
+      "result": "4-0",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-12-20T20:59:52.018782+00:00"
+    },
+    {
+      "bet_id": "564794:X2",
+      "match": "RC Celta de Vigo - Club Atlético de Madrid",
+      "market": "X2",
+      "result": "0-2",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.34,
+      "settled_at": "2026-12-20T20:59:53.572218+00:00"
     }
   ],
   "statistiques": {
     "total_paris": 189,
-    "paris_gagnes": 141,
-    "paris_perdus": 44,
-    "paris_en_attente": 4,
-    "taux_reussite": 76.22
+    "paris_gagnes": 143,
+    "paris_perdus": 45,
+    "paris_en_attente": 1,
+    "taux_reussite": 76.06
   },
-  "derniere_mise_a_jour": "2026-12-20T16:42:46.498317+00:00",
-  "updated_at": "2026-12-20T16:42:46.498321+00:00"
+  "derniere_mise_a_jour": "2026-12-20T20:59:57.978298+00:00",
+  "updated_at": "2026-12-20T20:59:57.978303+00:00"
 }
