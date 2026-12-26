@@ -1,10 +1,10 @@
 {
   "version": 10,
   "bankroll_initiale": 100.0,
-  "bankroll_actuelle": 89.53,
-  "benefice_total": -10.47,
-  "mises_totales": 195.0,
-  "gains_totaux": 184.53,
+  "bankroll_actuelle": 89.94,
+  "benefice_total": -10.06,
+  "mises_totales": 196.0,
+  "gains_totaux": 185.94,
   "mises_en_cours": 0.0,
   "paris": [
     {
@@ -4115,9 +4115,11 @@
       "exact_score_prediction": "1-1",
       "stake": 1.0,
       "potential_return": 1.41,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.41,
+      "status": "WON",
+      "result": "1-1",
+      "returned_amount": 1.41,
+      "settled_at": "2026-12-26T21:18:39.280350+00:00"
     },
     {
       "bet_id": "560702:1X",
@@ -8251,9 +8253,11 @@
       "exact_score_prediction": "1-1",
       "stake": 1.0,
       "potential_return": 1.41,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.41,
+      "status": "WON",
+      "result": "1-1",
+      "returned_amount": 1.41,
+      "settled_at": "2026-12-26T21:18:39.280350+00:00"
     },
     {
       "bet_id": "560702:1X",
@@ -10227,6 +10231,16 @@
       "stake": 1.0,
       "profit": 0.43,
       "settled_at": "2026-12-26T17:14:24.648140+00:00"
+    },
+    {
+      "bet_id": "560710:Under 3.5",
+      "match": "Hull City AFC - Liverpool FC",
+      "market": "Under 3.5",
+      "result": "1-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.41,
+      "settled_at": "2026-12-26T21:18:39.280350+00:00"
     }
   ],
   "backtests": [
@@ -17072,10 +17086,10 @@
     }
   ],
   "created_at": "2026-10-26T18:11:41.354906+00:00",
-  "bankroll": 89.53,
+  "bankroll": 89.94,
   "initial_bankroll": 100.0,
   "starting_bankroll": 100.0,
-  "profit": -10.47,
+  "profit": -10.06,
   "historique": [
     {
       "bet_id": "559648:Over 1.5",
@@ -19026,15 +19040,25 @@
       "stake": 1.0,
       "profit": 0.43,
       "settled_at": "2026-12-26T17:14:24.648140+00:00"
+    },
+    {
+      "bet_id": "560710:Under 3.5",
+      "match": "Hull City AFC - Liverpool FC",
+      "market": "Under 3.5",
+      "result": "1-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.41,
+      "settled_at": "2026-12-26T21:18:39.280350+00:00"
     }
   ],
   "statistiques": {
     "total_paris": 197,
-    "paris_gagnes": 148,
+    "paris_gagnes": 149,
     "paris_perdus": 47,
-    "paris_en_attente": 2,
-    "taux_reussite": 75.9
+    "paris_en_attente": 1,
+    "taux_reussite": 76.02
   },
-  "derniere_mise_a_jour": "2026-12-26T17:14:30.621998+00:00",
-  "updated_at": "2026-12-26T17:14:30.622007+00:00"
+  "derniere_mise_a_jour": "2026-12-26T21:18:45.844813+00:00",
+  "updated_at": "2026-12-26T21:18:45.844817+00:00"
 }
