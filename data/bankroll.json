@@ -17325,6 +17325,25 @@
       "profit_simulated": 0.43,
       "created_at": "2026-12-27T03:56:47.051504+00:00",
       "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:560705:Under 3.5",
+      "match_id": 560705,
+      "date": "2026-12-26",
+      "competition": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Everton FC",
+      "away_team": "Sunderland AFC",
+      "market": "Under 3.5",
+      "probability": 0.674,
+      "estimated_odds": 1.48,
+      "predicted_score": "1-1",
+      "actual_score": "0-2",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.48,
+      "created_at": "2026-12-27T12:33:03.826332+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
     }
   ],
   "created_at": "2026-10-26T18:11:41.354906+00:00",
@@ -19311,6 +19330,6 @@
     "paris_en_attente": 3,
     "taux_reussite": 75.63
   },
-  "derniere_mise_a_jour": "2026-12-27T03:56:47.129060+00:00",
-  "updated_at": "2026-12-27T03:56:47.129069+00:00"
+  "derniere_mise_a_jour": "2026-12-27T12:33:03.839924+00:00",
+  "updated_at": "2026-12-27T12:33:03.839928+00:00"
 }
