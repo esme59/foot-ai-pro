@@ -1,10 +1,10 @@
 {
   "version": 10,
   "bankroll_initiale": 100.0,
-  "bankroll_actuelle": 88.94,
-  "benefice_total": -11.06,
-  "mises_totales": 197.0,
-  "gains_totaux": 185.94,
+  "bankroll_actuelle": 87.35,
+  "benefice_total": -12.65,
+  "mises_totales": 200.0,
+  "gains_totaux": 187.35,
   "mises_en_cours": 0.0,
   "paris": [
     {
@@ -4159,9 +4159,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.37,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "1-1",
+      "returned_amount": 0.0,
+      "settled_at": "2026-12-28T00:30:56.609833+00:00"
     },
     {
       "bet_id": "560706:Over 2.5",
@@ -4178,9 +4180,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.41,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.41,
+      "status": "WON",
+      "result": "1-3",
+      "returned_amount": 1.41,
+      "settled_at": "2026-12-28T00:30:56.609936+00:00"
     },
     {
       "bet_id": "560703:Over 2.5",
@@ -4197,9 +4201,11 @@
       "exact_score_prediction": "1-1",
       "stake": 1.0,
       "potential_return": 1.47,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "2-0",
+      "returned_amount": 0.0,
+      "settled_at": "2026-12-28T00:30:56.609959+00:00"
     }
   ],
   "last_updated": "2026-10-26T17:56:44.745862+01:00",
@@ -8356,9 +8362,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.37,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "1-1",
+      "returned_amount": 0.0,
+      "settled_at": "2026-12-28T00:30:56.609833+00:00"
     },
     {
       "bet_id": "560706:Over 2.5",
@@ -8375,9 +8383,11 @@
       "exact_score_prediction": "1-2",
       "stake": 1.0,
       "potential_return": 1.41,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.41,
+      "status": "WON",
+      "result": "1-3",
+      "returned_amount": 1.41,
+      "settled_at": "2026-12-28T00:30:56.609936+00:00"
     },
     {
       "bet_id": "560703:Over 2.5",
@@ -8394,9 +8404,11 @@
       "exact_score_prediction": "1-1",
       "stake": 1.0,
       "potential_return": 1.47,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "2-0",
+      "returned_amount": 0.0,
+      "settled_at": "2026-12-28T00:30:56.609959+00:00"
     }
   ],
   "history": [
@@ -10369,6 +10381,36 @@
       "stake": 1.0,
       "profit": -1.0,
       "settled_at": "2026-12-27T03:56:40.180650+00:00"
+    },
+    {
+      "bet_id": "560704:Over 2.5",
+      "match": "Crystal Palace FC - Arsenal FC",
+      "market": "Over 2.5",
+      "result": "1-1",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-12-28T00:30:56.609833+00:00"
+    },
+    {
+      "bet_id": "560706:Over 2.5",
+      "match": "Coventry City FC - Chelsea FC",
+      "market": "Over 2.5",
+      "result": "1-3",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.41,
+      "settled_at": "2026-12-28T00:30:56.609936+00:00"
+    },
+    {
+      "bet_id": "560703:Over 2.5",
+      "match": "Manchester United FC - Nottingham Forest FC",
+      "market": "Over 2.5",
+      "result": "2-0",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-12-28T00:30:56.609959+00:00"
     }
   ],
   "backtests": [
@@ -17344,13 +17386,70 @@
       "profit_simulated": 0.48,
       "created_at": "2026-12-27T12:33:03.826332+00:00",
       "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:560704:Over 2.5",
+      "match_id": 560704,
+      "date": "2026-12-27",
+      "competition": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Crystal Palace FC",
+      "away_team": "Arsenal FC",
+      "market": "Over 2.5",
+      "probability": 0.7294,
+      "estimated_odds": 1.37,
+      "predicted_score": "1-2",
+      "actual_score": "1-1",
+      "stake_simulated": 1.0,
+      "status": "LOST",
+      "profit_simulated": -1.0,
+      "created_at": "2026-12-28T00:31:02.436278+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:560706:Over 2.5",
+      "match_id": 560706,
+      "date": "2026-12-27",
+      "competition": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Coventry City FC",
+      "away_team": "Chelsea FC",
+      "market": "Over 2.5",
+      "probability": 0.7068,
+      "estimated_odds": 1.41,
+      "predicted_score": "1-2",
+      "actual_score": "1-3",
+      "stake_simulated": 1.0,
+      "status": "WON",
+      "profit_simulated": 0.41,
+      "created_at": "2026-12-28T00:31:02.435948+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:560703:Over 2.5",
+      "match_id": 560703,
+      "date": "2026-12-27",
+      "competition": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Manchester United FC",
+      "away_team": "Nottingham Forest FC",
+      "market": "Over 2.5",
+      "probability": 0.6821,
+      "estimated_odds": 1.47,
+      "predicted_score": "1-1",
+      "actual_score": "2-0",
+      "stake_simulated": 1.0,
+      "status": "LOST",
+      "profit_simulated": -1.0,
+      "created_at": "2026-12-28T00:31:02.436109+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
     }
   ],
   "created_at": "2026-10-26T18:11:41.354906+00:00",
-  "bankroll": 88.94,
+  "bankroll": 87.35,
   "initial_bankroll": 100.0,
   "starting_bankroll": 100.0,
-  "profit": -11.06,
+  "profit": -12.65,
   "historique": [
     {
       "bet_id": "559648:Over 1.5",
@@ -19321,15 +19420,45 @@
       "stake": 1.0,
       "profit": -1.0,
       "settled_at": "2026-12-27T03:56:40.180650+00:00"
+    },
+    {
+      "bet_id": "560704:Over 2.5",
+      "match": "Crystal Palace FC - Arsenal FC",
+      "market": "Over 2.5",
+      "result": "1-1",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-12-28T00:30:56.609833+00:00"
+    },
+    {
+      "bet_id": "560706:Over 2.5",
+      "match": "Coventry City FC - Chelsea FC",
+      "market": "Over 2.5",
+      "result": "1-3",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.41,
+      "settled_at": "2026-12-28T00:30:56.609936+00:00"
+    },
+    {
+      "bet_id": "560703:Over 2.5",
+      "match": "Manchester United FC - Nottingham Forest FC",
+      "market": "Over 2.5",
+      "result": "2-0",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-12-28T00:30:56.609959+00:00"
     }
   ],
   "statistiques": {
     "total_paris": 200,
-    "paris_gagnes": 149,
-    "paris_perdus": 48,
-    "paris_en_attente": 3,
-    "taux_reussite": 75.63
+    "paris_gagnes": 150,
+    "paris_perdus": 50,
+    "paris_en_attente": 0,
+    "taux_reussite": 75.0
   },
-  "derniere_mise_a_jour": "2026-12-27T19:22:58.299693+00:00",
-  "updated_at": "2026-12-27T19:22:58.299702+00:00"
+  "derniere_mise_a_jour": "2026-12-28T00:31:02.448477+00:00",
+  "updated_at": "2026-12-28T00:31:02.448480+00:00"
 }
