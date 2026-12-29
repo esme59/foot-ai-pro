@@ -1,10 +1,10 @@
 {
   "version": 10,
   "bankroll_initiale": 100.0,
-  "bankroll_actuelle": 87.35,
-  "benefice_total": -12.65,
-  "mises_totales": 200.0,
-  "gains_totaux": 187.35,
+  "bankroll_actuelle": 86.58,
+  "benefice_total": -13.42,
+  "mises_totales": 202.0,
+  "gains_totaux": 188.58,
   "mises_en_cours": 0.0,
   "paris": [
     {
@@ -4222,9 +4222,11 @@
       "exact_score_prediction": "0-1",
       "stake": 1.0,
       "potential_return": 1.23,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.23,
+      "status": "WON",
+      "result": "1-1",
+      "returned_amount": 1.23,
+      "settled_at": "2026-12-29T21:41:37.748506+00:00"
     },
     {
       "bet_id": "560716:Under 3.5",
@@ -4241,9 +4243,11 @@
       "exact_score_prediction": "1-1",
       "stake": 1.0,
       "potential_return": 1.36,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "0-5",
+      "returned_amount": 0.0,
+      "settled_at": "2026-12-29T21:41:37.748602+00:00"
     },
     {
       "bet_id": "560720:X2",
@@ -8482,9 +8486,11 @@
       "exact_score_prediction": "0-1",
       "stake": 1.0,
       "potential_return": 1.23,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": 0.23,
+      "status": "WON",
+      "result": "1-1",
+      "returned_amount": 1.23,
+      "settled_at": "2026-12-29T21:41:37.748506+00:00"
     },
     {
       "bet_id": "560716:Under 3.5",
@@ -8501,9 +8507,11 @@
       "exact_score_prediction": "1-1",
       "stake": 1.0,
       "potential_return": 1.36,
-      "profit": 0.0,
-      "status": "PENDING",
-      "result": null
+      "profit": -1.0,
+      "status": "LOST",
+      "result": "0-5",
+      "returned_amount": 0.0,
+      "settled_at": "2026-12-29T21:41:37.748602+00:00"
     },
     {
       "bet_id": "560720:X2",
@@ -10525,6 +10533,26 @@
       "stake": 1.0,
       "profit": -1.0,
       "settled_at": "2026-12-28T00:30:56.609959+00:00"
+    },
+    {
+      "bet_id": "560719:Under 3.5",
+      "match": "Tottenham Hotspur FC - Brighton & Hove Albion FC",
+      "market": "Under 3.5",
+      "result": "1-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.23,
+      "settled_at": "2026-12-29T21:41:37.748506+00:00"
+    },
+    {
+      "bet_id": "560716:Under 3.5",
+      "match": "Hull City AFC - Leeds United FC",
+      "market": "Under 3.5",
+      "result": "0-5",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-12-29T21:41:37.748602+00:00"
     }
   ],
   "backtests": [
@@ -17560,10 +17588,10 @@
     }
   ],
   "created_at": "2026-10-26T18:11:41.354906+00:00",
-  "bankroll": 87.35,
+  "bankroll": 86.58,
   "initial_bankroll": 100.0,
   "starting_bankroll": 100.0,
-  "profit": -12.65,
+  "profit": -13.42,
   "historique": [
     {
       "bet_id": "559648:Over 1.5",
@@ -19564,15 +19592,35 @@
       "stake": 1.0,
       "profit": -1.0,
       "settled_at": "2026-12-28T00:30:56.609959+00:00"
+    },
+    {
+      "bet_id": "560719:Under 3.5",
+      "match": "Tottenham Hotspur FC - Brighton & Hove Albion FC",
+      "market": "Under 3.5",
+      "result": "1-1",
+      "status": "WON",
+      "stake": 1.0,
+      "profit": 0.23,
+      "settled_at": "2026-12-29T21:41:37.748506+00:00"
+    },
+    {
+      "bet_id": "560716:Under 3.5",
+      "match": "Hull City AFC - Leeds United FC",
+      "market": "Under 3.5",
+      "result": "0-5",
+      "status": "LOST",
+      "stake": 1.0,
+      "profit": -1.0,
+      "settled_at": "2026-12-29T21:41:37.748602+00:00"
     }
   ],
   "statistiques": {
     "total_paris": 203,
-    "paris_gagnes": 150,
-    "paris_perdus": 50,
-    "paris_en_attente": 3,
-    "taux_reussite": 75.0
+    "paris_gagnes": 151,
+    "paris_perdus": 51,
+    "paris_en_attente": 1,
+    "taux_reussite": 74.75
   },
-  "derniere_mise_a_jour": "2026-12-29T14:26:13.881079+00:00",
-  "updated_at": "2026-12-29T14:26:13.881085+00:00"
+  "derniere_mise_a_jour": "2026-12-29T21:41:44.630008+00:00",
+  "updated_at": "2026-12-29T21:41:44.630014+00:00"
 }
