@@ -18082,6 +18082,25 @@
       "profit_simulated": -1.0,
       "created_at": "2026-12-31T04:46:29.926046+00:00",
       "note": "Simulation rétrospective. Ne modifie pas la bankroll."
+    },
+    {
+      "backtest_id": "BACKTEST:560717:BTTS Oui",
+      "match_id": 560717,
+      "date": "2026-12-30",
+      "competition": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Manchester United FC",
+      "away_team": "Sunderland AFC",
+      "market": "BTTS Oui",
+      "probability": 0.6403,
+      "estimated_odds": 1.56,
+      "predicted_score": "1-1",
+      "actual_score": "2-0",
+      "stake_simulated": 1.0,
+      "status": "LOST",
+      "profit_simulated": -1.0,
+      "created_at": "2026-12-31T13:48:18.599358+00:00",
+      "note": "Simulation rétrospective. Ne modifie pas la bankroll."
     }
   ],
   "created_at": "2026-10-26T18:11:41.354906+00:00",
@@ -20188,6 +20207,6 @@
     "paris_en_attente": 0,
     "taux_reussite": 74.64
   },
-  "derniere_mise_a_jour": "2026-12-31T04:46:29.945328+00:00",
-  "updated_at": "2026-12-31T04:46:29.945335+00:00"
+  "derniere_mise_a_jour": "2026-12-31T13:48:18.614173+00:00",
+  "updated_at": "2026-12-31T13:48:18.614177+00:00"
 }
