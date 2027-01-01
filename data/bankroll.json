@@ -4395,6 +4395,25 @@
       "result": "2-0",
       "returned_amount": 0.0,
       "settled_at": "2026-12-31T04:46:23.944081+00:00"
+    },
+    {
+      "bet_id": "560724:1X",
+      "match_id": 560724,
+      "competition": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Leeds United FC",
+      "away_team": "Everton FC",
+      "match_date": "2027-01-01T20:00:00+00:00",
+      "created_date": "2027-01-01",
+      "market": "1X",
+      "probability": 0.8604,
+      "odds": 1.16,
+      "exact_score_prediction": "1-0",
+      "stake": 1.0,
+      "potential_return": 1.16,
+      "profit": 0.0,
+      "status": "PENDING",
+      "result": null
     }
   ],
   "last_updated": "2026-10-26T17:56:44.745862+01:00",
@@ -8787,6 +8806,25 @@
       "result": "2-0",
       "returned_amount": 0.0,
       "settled_at": "2026-12-31T04:46:23.944081+00:00"
+    },
+    {
+      "bet_id": "560724:1X",
+      "match_id": 560724,
+      "competition": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Leeds United FC",
+      "away_team": "Everton FC",
+      "match_date": "2027-01-01T20:00:00+00:00",
+      "created_date": "2027-01-01",
+      "market": "1X",
+      "probability": 0.8604,
+      "odds": 1.16,
+      "exact_score_prediction": "1-0",
+      "stake": 1.0,
+      "potential_return": 1.16,
+      "profit": 0.0,
+      "status": "PENDING",
+      "result": null
     }
   ],
   "history": [
@@ -20201,12 +20239,12 @@
     }
   ],
   "statistiques": {
-    "total_paris": 209,
+    "total_paris": 210,
     "paris_gagnes": 156,
     "paris_perdus": 53,
-    "paris_en_attente": 0,
+    "paris_en_attente": 1,
     "taux_reussite": 74.64
   },
-  "derniere_mise_a_jour": "2026-12-31T21:10:00.550641+00:00",
-  "updated_at": "2026-12-31T21:10:00.550646+00:00"
+  "derniere_mise_a_jour": "2027-01-01T05:01:32.521904+00:00",
+  "updated_at": "2027-01-01T05:01:32.521912+00:00"
 }
